@@ -54,3 +54,48 @@ def ajustar_umbral(y_val, probs_val, candidatos=np.arange(0.1, 0.91, 0.05)) -> f
 
 # Línea base publicada (letras, MERGE) — Comparación 2
 LINEA_BASE_MERGE = {"f1_cuadrante": 0.7140, "r2_activacion": 0.366, "r2_valencia": 0.569}
+
+
+
+# Remuestreo pareado (paired bootstrap) — Sección 4.6.3
+def _r2(y, yp):
+    return 1 - ((y - yp) ** 2).sum() / ((y - y.mean()) ** 2).sum()
+
+
+METRICAS_BOOTSTRAP = {
+    "r2_valencia": lambda d: _r2(d["valencia"], d["valencia_pred"]),
+    "r2_activacion": lambda d: _r2(d["activacion"], d["activacion_pred"]),
+    "mse_promedio": lambda d: (((d["valencia"] - d["valencia_pred"]) ** 2).mean()
+                               + ((d["activacion"] - d["activacion_pred"]) ** 2).mean()) / 2,
+    "f1_macro_cuadrante": lambda d: f1_score(
+        d["cuadrante"], cuadrante_desde_va(d["valencia_pred"], d["activacion_pred"]),
+        average="macro", labels=CUADRANTES, zero_division=0),
+}
+
+
+def bootstrap_pareado(preds_base, preds_nueva, metrica, n=1000, semilla=0) -> dict:
+    """Diferencia nueva - base con IC del 95 % (Berg-Kirkpatrick et al., 2012).
+
+    preds_base, preds_nueva: listas de DataFrames de predicciones_test.csv, uno por
+    semilla. En cada una de las n muestras se remuestrean las letras de test con
+    reemplazo (las mismas para todas las corridas), la métrica se promedia sobre las
+    semillas y se resta. Es significativa si el intervalo no contiene el 0.
+    """
+    f = METRICAS_BOOTSTRAP[metrica]
+    columnas = ["id", "cuadrante", "valencia", "activacion", "valencia_pred", "activacion_pred"]
+    base = [{c: df[c].values for c in columnas} for df in preds_base]
+    nueva = [{c: df[c].values for c in columnas} for df in preds_nueva]
+    for d in base + nueva:
+        assert (d["id"] == base[0]["id"]).all(), "las predicciones no tienen las mismas letras en el mismo orden"
+
+    def diferencia(idx):
+        media = lambda corridas: np.mean([f({c: d[c][idx] for c in columnas}) for d in corridas])
+        return media(nueva) - media(base)
+
+    n_letras = len(base[0]["id"])
+    rng = np.random.default_rng(semilla)
+    difs = np.array([diferencia(rng.integers(0, n_letras, n_letras)) for _ in range(n)])
+    inf, sup = np.percentile(difs, [2.5, 97.5])
+    return {"metrica": metrica, "diferencia": float(diferencia(np.arange(n_letras))),
+            "ic95_inf": float(inf), "ic95_sup": float(sup),
+            "significativa": bool(inf > 0 or sup < 0)}

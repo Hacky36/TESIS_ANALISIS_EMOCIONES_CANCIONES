@@ -21,7 +21,8 @@ from torch import nn
 from torch.utils.data import DataLoader, Dataset
 
 from datos import EMOCIONES
-from metricas import metricas_cuadrante, metricas_regresion
+from metricas import (ajustar_umbral, metricas_clasificacion, metricas_cuadrante,
+                      metricas_regresion)
 
 HIPERPARAMETROS = {          # Cuadro 4.3
     "lr": 2e-5,
@@ -195,6 +196,8 @@ def entrenar(modelo, tokenizer, merge: pd.DataFrame, semilla: int, carpeta_salid
         print(f"Época {epoca}: pérdida reg={fila['perdida_reg']:.4f} | "
               f"val MSE={m_val['mse_promedio']:.4f} | val R2 V={m_val['r2_valencia']:.3f} "
               f"A={m_val['r2_activacion']:.3f} | {fila['segundos']}s")
+        if fila["perdida_cls"] is not None:
+            print(f"   pérdida BRIGHTER={fila['perdida_cls']:.4f} en {fila['lotes_cls']} de {pasos_epoca} lotes")
         if m_val["mse_promedio"] < mejor_mse:                       # selección por MSE val
             mejor_mse = m_val["mse_promedio"]
             torch.save(modelo.state_dict(), ruta_mejor)
@@ -210,7 +213,24 @@ def entrenar(modelo, tokenizer, merge: pd.DataFrame, semilla: int, carpeta_salid
                   "f1_macro_cuadrante": float(res_q["f1_macro_cuadrante"]),
                   "matriz_confusion": res_q["matriz_confusion"].tolist(),
                   "semilla": semilla, "mejor_val_mse": mejor_mse, "hiperparametros": hp}
-
+    
+    # Tarea auxiliar (solo multitarea): tau se ajusta en la validación de BRIGHTER
+    # y se aplica en su test. No interviene en la selección del modelo.
+    if it_A is not None:
+        L_bval = cargador(brighter["validacion"], "texto", EMOCIONES, tokenizer, hp["max_len"], 32, False)
+        L_btest = cargador(brighter["test"], "texto", EMOCIONES, tokenizer, hp["max_len"], 32, False)
+        tau = ajustar_umbral(brighter["validacion"][EMOCIONES].values,
+                             predecir_clasificacion(modelo, L_bval, dispositivo))
+        probs = predecir_clasificacion(modelo, L_btest, dispositivo)
+        m_cls = metricas_clasificacion(brighter["test"][EMOCIONES].values, probs, tau)
+        resultados.update({"brighter_tau": tau,
+                           **{f"brighter_{k}": float(v) for k, v in m_cls.items()}})
+        print(f"BRIGHTER test (tau={tau:.2f}): F1 macro={m_cls['f1_macro']:.3f} | "
+              f"F1 micro={m_cls['f1_micro']:.3f} | exactitud={m_cls['exactitud']:.3f}")
+        pd.DataFrame(probs, columns=EMOCIONES).assign(id=brighter["test"]["id"].values).to_csv(
+            os.path.join(carpeta_salida, "probabilidades_brighter_test.csv"), index=False)
+    
+    
     pd.DataFrame({"id": te["id"].values, "cuadrante": te.cuadrante.values,
                   "valencia": te.valencia.values, "activacion": te.activacion.values,
                   "valencia_pred": pt[:, 0], "activacion_pred": pt[:, 1]}
