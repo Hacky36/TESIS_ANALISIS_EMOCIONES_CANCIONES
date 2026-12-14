@@ -1,0 +1,9 @@
+configuracion,f1_medio,ic95_inf,ic95_sup,supera_azar,supera_mayoritaria
+TU-A,0.383,0.262,0.493,True,True
+TU-B,0.42,0.302,0.536,True,True
+TU-C,0.394,0.282,0.493,True,True
+MT-A,0.425,0.304,0.539,True,True
+MT-B,0.412,0.292,0.522,True,True
+MT-C,0.389,0.274,0.499,True,True
+MT-B-p05,0.419,0.303,0.531,True,True
+MT-B-p09,0.4,0.276,0.516,True,True

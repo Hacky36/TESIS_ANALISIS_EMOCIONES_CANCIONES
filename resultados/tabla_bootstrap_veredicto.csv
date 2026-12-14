@@ -1,0 +1,34 @@
+comparacion,metrica,diferencia_media,semillas_positivas,significativas_pos,significativas_neg,veredicto
+MT-A vs TU-A,f1_macro_cuadrante,0.0247,5,1,0,sin evidencia suficiente
+MT-A vs TU-A,r2_valencia,-0.0168,1,0,0,sin evidencia suficiente
+MT-A vs TU-A,r2_activacion,-0.0134,3,0,0,sin evidencia suficiente
+MT-B vs TU-B,f1_macro_cuadrante,-0.0018,2,0,0,sin evidencia suficiente
+MT-B vs TU-B,r2_valencia,-0.0026,1,0,0,sin evidencia suficiente
+MT-B vs TU-B,r2_activacion,-0.0167,2,0,1,sin evidencia suficiente
+MT-C vs TU-C,f1_macro_cuadrante,0.0091,4,1,1,sin evidencia suficiente
+MT-C vs TU-C,r2_valencia,-0.0085,2,0,0,sin evidencia suficiente
+MT-C vs TU-C,r2_activacion,-0.026,1,0,1,sin evidencia suficiente
+TU-B vs TU-A,f1_macro_cuadrante,0.0211,4,2,0,sin evidencia suficiente
+TU-B vs TU-A,r2_valencia,-0.0139,1,0,0,sin evidencia suficiente
+TU-B vs TU-A,r2_activacion,0.0434,5,4,0,evidencia: la primera es mejor
+TU-C vs TU-A,f1_macro_cuadrante,0.0163,5,0,0,sin evidencia suficiente
+TU-C vs TU-A,r2_valencia,-0.0099,1,0,0,sin evidencia suficiente
+TU-C vs TU-A,r2_activacion,0.0394,5,2,0,sin evidencia suficiente
+TU-C vs TU-B,f1_macro_cuadrante,-0.0048,1,0,0,sin evidencia suficiente
+TU-C vs TU-B,r2_valencia,0.004,3,0,0,sin evidencia suficiente
+TU-C vs TU-B,r2_activacion,-0.004,1,0,0,sin evidencia suficiente
+MT-B vs MT-A,f1_macro_cuadrante,-0.0054,1,0,0,sin evidencia suficiente
+MT-B vs MT-A,r2_valencia,0.0003,3,0,1,sin evidencia suficiente
+MT-B vs MT-A,r2_activacion,0.0401,5,3,0,evidencia: la primera es mejor
+MT-C vs MT-A,f1_macro_cuadrante,0.0007,3,1,1,sin evidencia suficiente
+MT-C vs MT-A,r2_valencia,-0.0016,3,0,1,sin evidencia suficiente
+MT-C vs MT-A,r2_activacion,0.0268,4,3,1,evidencia: la primera es mejor
+MT-C vs MT-B,f1_macro_cuadrante,0.0061,3,1,1,sin evidencia suficiente
+MT-C vs MT-B,r2_valencia,-0.0019,2,0,0,sin evidencia suficiente
+MT-C vs MT-B,r2_activacion,-0.0132,2,1,1,sin evidencia suficiente
+MT-B-p05 vs TU-B,f1_macro_cuadrante,-0.0071,4,0,1,sin evidencia suficiente
+MT-B-p05 vs TU-B,r2_valencia,-0.0049,2,0,0,sin evidencia suficiente
+MT-B-p05 vs TU-B,r2_activacion,-0.033,0,0,2,sin evidencia suficiente
+MT-B-p09 vs TU-B,f1_macro_cuadrante,0.0046,3,0,0,sin evidencia suficiente
+MT-B-p09 vs TU-B,r2_valencia,-0.0025,2,0,0,sin evidencia suficiente
+MT-B-p09 vs TU-B,r2_activacion,-0.0193,0,0,0,sin evidencia suficiente

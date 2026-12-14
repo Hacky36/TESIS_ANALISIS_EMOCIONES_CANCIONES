@@ -1,0 +1,58 @@
+[
+  {
+    "epoca": 1,
+    "segundos": 107.1,
+    "perdida_reg": 0.12051672916083286,
+    "perdida_cls": 0.5557122319936753,
+    "lotes_cls": 105,
+    "val_mse_valencia": 0.10693631464817832,
+    "val_pearson_valencia": 0.6962649353901862,
+    "val_r2_valencia": 0.47704088778335907,
+    "val_mse_activacion": 0.05093977167846484,
+    "val_pearson_activacion": 0.48441206271602577,
+    "val_r2_activacion": 0.1349293140855632,
+    "val_mse_promedio": 0.07893804316332158
+  },
+  {
+    "epoca": 2,
+    "segundos": 95.1,
+    "perdida_reg": 0.07728437766854768,
+    "perdida_cls": 0.4446664829124776,
+    "lotes_cls": 129,
+    "val_mse_valencia": 0.118409117511266,
+    "val_pearson_valencia": 0.7176947521116366,
+    "val_r2_valencia": 0.4209345330837765,
+    "val_mse_activacion": 0.043343108893701965,
+    "val_pearson_activacion": 0.5526679826486052,
+    "val_r2_activacion": 0.26393755399987184,
+    "val_mse_promedio": 0.08087611320248397
+  },
+  {
+    "epoca": 3,
+    "segundos": 107.6,
+    "perdida_reg": 0.06302216487902039,
+    "perdida_cls": 0.39851897654051965,
+    "lotes_cls": 104,
+    "val_mse_valencia": 0.11323014569870649,
+    "val_pearson_valencia": 0.7261874013706653,
+    "val_r2_valencia": 0.446261668306285,
+    "val_mse_activacion": 0.04560990267276793,
+    "val_pearson_activacion": 0.5568958057475274,
+    "val_r2_activacion": 0.22544235104410015,
+    "val_mse_promedio": 0.07942002418573721
+  },
+  {
+    "epoca": 4,
+    "segundos": 105.6,
+    "perdida_reg": 0.048190641535596004,
+    "perdida_cls": 0.37809486269393816,
+    "lotes_cls": 107,
+    "val_mse_valencia": 0.10120862995942394,
+    "val_pearson_valencia": 0.731793832526453,
+    "val_r2_valencia": 0.5050514369568795,
+    "val_mse_activacion": 0.04587572566408804,
+    "val_pearson_activacion": 0.5672299169304562,
+    "val_r2_activacion": 0.220928085081453,
+    "val_mse_promedio": 0.07354217781175598
+  }
+]

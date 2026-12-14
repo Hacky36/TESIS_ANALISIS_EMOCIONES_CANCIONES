@@ -1,0 +1,54 @@
+{
+  "mse_valencia": 0.09440293814767332,
+  "pearson_valencia": 0.7406180801072211,
+  "r2_valencia": 0.5273002346465459,
+  "mse_activacion": 0.0381614033771863,
+  "pearson_activacion": 0.6377305894347087,
+  "r2_activacion": 0.3972011347022839,
+  "mse_promedio": 0.06628217076242982,
+  "exactitud_cuadrante": 0.7083333333333334,
+  "f1_macro_cuadrante": 0.705307670017051,
+  "matriz_confusion": [
+    [
+      48,
+      3,
+      8,
+      30
+    ],
+    [
+      3,
+      87,
+      15,
+      2
+    ],
+    [
+      2,
+      3,
+      71,
+      16
+    ],
+    [
+      7,
+      1,
+      22,
+      66
+    ]
+  ],
+  "semilla": 46,
+  "mejor_val_mse": 0.07425715050137345,
+  "hiperparametros": {
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "batch_size": 16,
+    "epocas": 4,
+    "max_len": 512,
+    "dropout": 0.1,
+    "p": 0.7,
+    "micro_lote": 4
+  },
+  "brighter_tau": 0.30000000000000004,
+  "brighter_exactitud": 0.20766961651917404,
+  "brighter_f1_macro": 0.5606494800634428,
+  "brighter_f1_micro": 0.6020007145409073
+}

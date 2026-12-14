@@ -1,0 +1,737 @@
+﻿configuracion,id,cuadrante,q_original,verso_top,tokens_top,tokens_azar,cambio_top,cambia_cuadrante_top,cambio_azar,cambia_cuadrante_azar
+TU-C,L017-133,Q2,Q2,Conducido,3,4,0.0032958984375,False,0.00482177734375,False
+TU-C,L020-162,Q3,Q3,¿Es el frío que dejaste?,9,8,0.0086669921875,False,0.004638671875,False
+TU-C,L036-118,Q1,Q1,"Ah, ah, ah, ah",7,9,0.0107421875,False,0.009521484375,False
+TU-C,L073,Q2,Q3,Alimentándose del caos,6,8,0.016265869140625,False,0.003631591796875,False
+TU-C,L198,Q4,Q4,El amor es lloroso o es gay,10,8,0.056884765625,False,0.068115234375,False
+TU-C,MT0000040773,Q1,Q1,Vamos a hacer la polka de barril de cerveza.,13,13,0.0145263671875,False,0.00396728515625,False
+TU-C,MT0000059269,Q3,Q3,"La rosa de Mexicali, deja de llorar.",12,10,0.065185546875,False,0.0328369140625,False
+TU-C,MT0000091401,Q1,Q1,"Ella va ooh woppa dodalada, ooh, ooh",16,15,0.0159912109375,False,0.0159912109375,False
+TU-C,MT0000091781,Q3,Q3,Encierro mi vestido.,7,5,0.016571044921875,False,0.024078369140625,False
+TU-C,MT0000095414,Q3,Q4,Cierto los ojos.,6,6,0.018310546875,False,0.009765625,False
+TU-C,MT0000103874,Q1,Q4,Quiero ser todo lo tuyo.,9,9,0.0107574462890625,False,0.0160369873046875,False
+TU-C,MT0000119701,Q4,Q4,"Como glorioso, glamoroso",8,8,0.0682373046875,False,0.0567626953125,False
+TU-C,MT0000133200,Q2,Q2,¿Esto es todo? ¿Está bien?,10,10,0.003570556640625,False,0.0301513671875,False
+TU-C,MT0000146284,Q4,Q4,Nos enamoramos voluntariamente,7,9,0.006103515625,False,0.0245361328125,False
+TU-C,MT0000164441,Q4,Q4,Mi último sol se está hundiendo rápidamente,10,12,0.0467529296875,False,0.09716796875,False
+TU-C,MT0000175597,Q3,Q3,"Tomó el polvo de Joan of Arc,",10,11,0.013427734375,False,0.04803466796875,False
+TU-C,MT0000185601,Q1,Q1,Invoooooooooooooooooooooooolved,11,10,0.0362548828125,False,0.03369140625,False
+TU-C,MT0000192982,Q3,Q3,"Oh, el andamio es alto y la eternidad está cerca",15,16,0.01678466796875,False,0.0074462890625,False
+TU-C,MT0000195705,Q4,Q4,De un amor que es libre,7,7,0.04638671875,False,0.021240234375,False
+TU-C,MT0000214287,Q3,Q4,Perdónalo . No sabe el camino .,11,10,0.0733642578125,False,0.0235595703125,False
+TU-C,MT0000216849,Q2,Q2,¡Sal de la vida de mi maldita madre!,13,15,0.00360107421875,False,0.010498046875,False
+TU-C,MT0000218346,Q4,Q4,El nombre del Señor es digno de ser alabado,10,9,0.034423828125,False,0.019775390625,False
+TU-C,MT0000255724,Q3,Q3,Y gritando .,5,5,0.014892578125,False,0.041778564453125,False
+TU-C,MT0000258646,Q2,Q2,Su familia ha ordenado un plato de pu pu.,11,10,0.021148681640625,False,0.021942138671875,False
+TU-C,MT0000259235,Q3,Q3,"Y no sean conocidos por ningún nombre excepto ""deportados""",13,14,0.00638580322265625,False,0.01004791259765625,False
+TU-C,MT0000265621,Q4,Q4,Viajero universal,4,4,0.0244140625,False,0.019287109375,False
+TU-C,MT0000268576,Q3,Q3,"Señor, ¿cuánto tiempo debe durar esto?",12,10,0.01055908203125,False,0.00567626953125,False
+TU-C,MT0000283043,Q2,Q2,Despreza este sentimiento.,8,9,0.0155487060546875,False,0.0271759033203125,True
+TU-C,MT0000310204,Q1,Q4,"Oh, mi amor, de un bebé llorando",12,10,0.06646728515625,False,0.0009765625,False
+TU-C,MT0000325093,Q1,Q4,Esperando por esta noche,5,6,0.023681640625,False,0.022705078125,False
+TU-C,MT0000348553,Q4,Q4,Martini seco,3,5,0.00750732421875,False,0.05279541015625,False
+TU-C,MT0000391566,Q4,Q4,"Ooh oh oh oh oh oh oh oh oh oh, sí sí sí, sí sí.",19,21,0.0852203369140625,False,0.04913330078125,False
+TU-C,MT0000446304,Q3,Q3,Nunca supe el punto de No Return hasta que lo crucé.,16,16,0.01654052734375,False,0.02203369140625,False
+TU-C,MT0000456939,Q2,Q2,Suicidio,2,4,0.029994964599609375,True,0.018314361572265625,False
+TU-C,MT0000489470,Q4,Q3,Está bajo una sombra de azul,7,9,0.0286865234375,False,0.004638671875,False
+TU-C,MT0000515256,Q3,Q4,"Susurraré ""buenas noches"", apagaré la luz, y besaré mi almohada.",23,23,0.00146484375,False,0.03076171875,False
+TU-C,MT0000526302,Q4,Q2,Triunfante,5,6,0.005809307098388672,True,0.010023117065429688,True
+TU-C,MT0000534539,Q3,Q3,Mi parte de la risa,7,8,0.0238037109375,False,0.009521484375,False
+TU-C,MT0000540286,Q1,Q4,Te recogeré todo yo mismo.,7,8,0.02569580078125,False,0.0335693359375,False
+TU-C,MT0000553622,Q3,Q3,La llama de los no inspirados...,8,6,0.00537109375,False,0.034423828125,False
+TU-C,MT0000599398,Q4,Q4,El cambio devuelve el éxito,7,8,0.017822265625,False,0.010986328125,False
+TU-C,MT0000603187,Q3,Q3,¿He soñado con esta creencia?,10,12,0.02069091796875,False,0.04388427734375,False
+TU-C,MT0000619767,Q3,Q3,"Cariño, hemos terminado (Cariño, hemos terminado)",13,14,0.0450439453125,False,0.0123291015625,False
+TU-C,MT0000630628,Q4,Q4,Mi hermana tiene sus auriculares en,8,9,0.0123291015625,False,0.01220703125,False
+TU-C,MT0000633351,Q4,Q4,"No como un extraño, querida, sino mi propio verdadero amor.",14,12,0.0369873046875,False,0.06103515625,False
+TU-C,MT0000661250,Q3,Q3,He tenido miedo.,5,6,0.008056640625,False,0.00494384765625,False
+TU-C,MT0000661847,Q4,Q4,Con Dios como nuestro padre,6,7,0.0220947265625,False,0.0072021484375,False
+TU-C,MT0000670865,Q4,Q4,Pregúntale si quiere que vuelva a casa.,12,10,0.0289306640625,False,0.0189208984375,False
+TU-C,MT0000707663,Q4,Q4,"Cada uno que pasa va, ah",9,10,0.032470703125,False,0.0618896484375,False
+TU-C,MT0000714708,Q1,Q1,Hola Sr. DJ,5,5,0.022705078125,False,0.0128173828125,False
+TU-C,MT0000724357,Q2,Q2,"Negro, vamos fuerte",6,7,0.0062255859375,False,0.006103515625,False
+TU-C,MT0000734482,Q4,Q3,Murmuros por debajo,6,8,0.02435302734375,False,0.010345458984375,False
+TU-C,MT0000747666,Q3,Q3,Me siento como un tonto .,8,7,0.02374267578125,False,0.0096435546875,False
+TU-C,MT0000753074,Q4,Q4,Viene para llevarme a casa,8,9,0.010406494140625,False,0.0145111083984375,False
+TU-C,MT0000762097,Q4,Q4,De Dios nuestro Padre Celestial,8,6,0.04248046875,False,0.0084228515625,False
+TU-C,MT0000766316,Q1,Q1,"Mujer amor, hey hey hey, mujer amor, hey hey",15,14,0.035694122314453125,True,0.03261566162109375,True
+TU-C,MT0000775053,Q4,Q1,"Ven y toca los acordes del amor, amigo mío.",14,14,0.04986572265625,False,0.03472900390625,False
+TU-C,MT0000776108,Q3,Q3,"Y cuántas veces debo brillar mis zapatos, oh Señor",13,11,0.0850830078125,False,0.0306396484375,False
+TU-C,MT0000783307,Q2,Q2,Joder Ron Hubbard y yo.,10,9,0.0064697265625,False,0.006103515625,False
+TU-C,MT0000832464,Q3,Q3,Este es el hotel del corazón,7,8,0.0159912109375,False,0.00909423828125,False
+TU-C,MT0000853072,Q3,Q3,Nadie ha cogido el ramo.,9,10,0.01959228515625,False,0.038818359375,False
+TU-C,MT0000863232,Q4,Q3,Quiero saber.,5,7,0.013671875,False,0.00445556640625,False
+TU-C,MT0000871290,Q1,Q4,Y seguramente toda tu suciedad se convertirá en oro,12,10,0.0137939453125,False,0.020751953125,False
+TU-C,MT0000875520,Q1,Q1,Desenterro,4,5,0.07155609130859375,False,0.00897216796875,False
+TU-C,MT0000886390,Q1,Q4,La promesa de un amor como nunca he conocido,10,12,0.0179443359375,False,0.0223388671875,False
+TU-C,MT0000889229,Q3,Q2,Golpeadlos muertos .,7,8,0.04184532165527344,False,0.02822113037109375,False
+TU-C,MT0000901959,Q4,Q4,"Hip-hop, hip-hop, el lenguaje del ferrocarril subterráneo",15,15,0.01434326171875,False,0.0228271484375,False
+TU-C,MT0000903225,Q4,Q4,Hola viejo amigo,4,4,0.01708984375,False,0.02197265625,False
+TU-C,MT0000950090,Q3,Q3,"Cariño , estás sanando .",8,7,0.0126953125,False,0.004150390625,False
+TU-C,MT0001032211,Q4,Q3,Mis amigos .,4,3,0.01318359375,False,0.01263427734375,False
+TU-C,MT0001104467,Q3,Q3,Me encuentro con ese dolor de corazón como una pared,11,12,0.006103515625,False,0.0113525390625,False
+TU-C,MT0001137053,Q3,Q4,Estar brillando y inútil en un campo de nieve,12,12,0.0341796875,False,0.06494140625,False
+TU-C,MT0001217651,Q1,Q1,"Chop-Chop, les encanta Chop-Chop, quieren",3,5,0.0,False,0.00439453125,False
+TU-C,MT0001243097,Q4,Q4,Para guiarnos con la luz del amor,9,9,0.026123046875,False,0.028564453125,False
+TU-C,MT0001356476,Q1,Q1,Gastando todo mi dinero,7,6,0.003757476806640625,False,0.00467681884765625,False
+TU-C,MT0001356637,Q3,Q4,para hacerte volver .,6,8,0.005126953125,False,0.026123046875,False
+TU-C,MT0001376988,Q2,Q2,Es un amado amigo mío,8,10,0.00286865234375,False,0.006591796875,False
+TU-C,MT0001383277,Q2,Q2,"¡Gana dinero, toma dinero, sí, negro, sí!",16,15,0.02978515625,False,0.00567626953125,False
+TU-C,MT0001473158,Q2,Q2,"El S-N-doble-O-P, el único, fo' sho'",20,19,0.0263671875,False,0.0125732421875,False
+TU-C,MT0001494812,Q4,Q4,"Sí, sí, sí, sí, sí, sí",11,9,0.072540283203125,False,0.006256103515625,False
+TU-C,MT0001497786,Q3,Q4,"La lluvia, la lluvia cae",7,8,0.0157470703125,False,0.005859375,False
+TU-C,MT0001518335,Q3,Q4,Resolverá su inseguridad,6,6,0.07855224609375,False,0.05694580078125,False
+TU-C,MT0001523435,Q3,Q3,Estoy lleno de miseria,6,5,0.05713653564453125,True,0.00897216796875,False
+TU-C,MT0001566152,Q3,Q3,En el resplandor del crepúsculo veo,12,11,0.076416015625,False,0.016845703125,False
+TU-C,MT0001594582,Q4,Q4,Voy a ser tu bebé esta noche.,10,11,0.051513671875,False,0.02813720703125,False
+TU-C,MT0001598710,Q3,Q3,Me he vuelto aburrido como el viejo alambre de púas de Livin.,18,16,0.021728515625,False,0.018798828125,False
+TU-C,MT0001608499,Q3,Q3,Su boca en el metal,6,7,0.01953125,False,0.00213623046875,False
+TU-C,MT0001615005,Q2,Q2,Me llenas la cabeza de mentiras interminables,10,8,0.004638671875,False,0.00518798828125,False
+TU-C,MT0001624303,Q4,Q4,"Me alegro mucho de conocerte, cheerio, y toodle-oo",17,16,0.0360107421875,False,0.072021484375,False
+TU-C,MT0001638394,Q4,Q4,"El cielo, el Edén",7,7,0.1026611328125,False,0.06866455078125,False
+TU-C,MT0001661022,Q4,Q4,Jack Frost te está pegando la nariz.,10,9,0.023681640625,False,0.013427734375,False
+TU-C,MT0001757676,Q1,Q4,Cuando la última ronda de arriba está en orden,10,9,0.00732421875,False,0.00238037109375,False
+TU-C,MT0001766004,Q2,Q2,Este pecado no es racismo en lo peor es feo,12,11,0.014892578125,False,0.003173828125,False
+TU-C,MT0001810607,Q3,Q3,"Sí, ella se ha ido de mí dejó mi corazón en la miseria",14,16,0.0394287109375,False,0.00830078125,False
+TU-C,MT0001927015,Q1,Q1,"Papá, está haciendo el Jerk.",10,8,0.008636474609375,False,0.00396728515625,False
+TU-C,MT0001938929,Q2,Q2,Hasta que el tío Sam te pone un arma en la mano .,15,13,0.0186767578125,False,0.0157470703125,False
+TU-C,MT0001942272,Q4,Q4,Todas las lágrimas se secan,9,9,0.0623779296875,False,0.021728515625,False
+TU-C,MT0001967655,Q4,Q4,"Creo que siento el calor del horno enojado,",13,14,0.008056640625,False,0.0126953125,False
+TU-C,MT0002006203,Q3,Q3,¿No es una pena?,7,9,0.00867462158203125,False,0.03064727783203125,True
+TU-C,MT0002057142,Q3,Q3,Aqualung se siente pesado,7,7,0.00390625,False,0.0189208984375,False
+TU-C,MT0002179342,Q1,Q4,Vuelve mi vida,6,6,0.0089111328125,False,0.0347900390625,False
+TU-C,MT0002225477,Q2,Q2,O tal vez son las palabras de mi hombre Killa Black,13,11,0.004638671875,False,0.0111083984375,False
+TU-C,MT0002238737,Q4,Q4,Río salado,4,6,0.0335693359375,False,0.022705078125,False
+TU-C,MT0002371970,Q4,Q3,Pasteado por la lengua de un mar verde como un escarabajo,16,14,0.0236663818359375,False,0.0057373046875,False
+TU-C,MT0002390941,Q3,Q2,La enfermedad del orgullo.,6,6,0.00408935546875,False,0.0052490234375,False
+TU-C,MT0002538335,Q1,Q2,"Inna gogo club gyal se sienta en mi regazo, ¿qué?!",18,17,0.0408935546875,False,0.012939453125,False
+TU-C,MT0002549047,Q3,Q3,Y voy a bajar lentamente,6,6,0.013427734375,False,0.0191650390625,False
+TU-C,MT0002602057,Q2,Q1,Si me convierto en una estrella de cine,10,10,0.02850341796875,False,0.043548583984375,False
+TU-C,MT0002634024,Q3,Q3,Fui criado en el gueto de la ciudad,11,11,0.01953125,False,0.01385498046875,False
+TU-C,MT0002761408,Q2,Q3,"Una belleza del pasado, se marchó en el calor",12,13,0.021728515625,False,0.00830078125,False
+TU-C,MT0002786674,Q1,Q4,Hershey y su barra de chocolate,9,8,0.0487823486328125,False,0.0133056640625,False
+TU-C,MT0002803746,Q4,Q4,¿No vas a empacar tus maletas y irte?,12,12,0.0186767578125,False,0.0068359375,False
+TU-C,MT0002846256,Q4,Q4,"Cuando me sonríes, lloro",9,9,0.1455078125,False,0.0087890625,False
+TU-C,MT0002903697,Q4,Q4,"En el Blue, Blue Heaven rendezvous",8,10,0.04541015625,False,0.0196533203125,False
+TU-C,MT0002915967,Q3,Q3,"He sido tu esclavo, bebé.",9,8,0.0189208984375,False,0.0389404296875,False
+TU-C,MT0002962258,Q1,Q1,La crema de la crema es quien soy,9,11,0.0128173828125,False,0.0260009765625,False
+TU-C,MT0003019852,Q2,Q3,Nos quedamos en el curso nunca cayó de la pista,13,12,0.01702880859375,False,0.0040283203125,False
+TU-C,MT0003025046,Q4,Q4,"Hermoso, hermoso, hermoso, hermoso Muchacho",14,14,0.035491943359375,False,0.036773681640625,False
+TU-C,MT0003131435,Q1,Q1,"Hasta el final, chica.",8,10,0.0062255859375,False,0.013427734375,False
+TU-C,MT0003163405,Q4,Q4,Nuestro salvador,5,7,0.0604248046875,False,0.0816650390625,False
+TU-C,MT0003209662,Q2,Q4,El infinito lame la lengua de las espinas,10,11,0.02509307861328125,True,0.04032135009765625,True
+TU-C,MT0003287170,Q4,Q4,"Viene tu reino, se haga tu voluntad",10,9,0.0350341796875,False,0.036376953125,False
+TU-C,MT0003309945,Q2,Q2,"Mi reino, mi dominio",5,6,0.0040283203125,False,0.00775146484375,False
+TU-C,MT0003343422,Q3,Q3,Incómodo en mi silla fácil,8,7,0.0201416015625,False,0.0406494140625,False
+TU-C,MT0003352308,Q3,Q3,Despierto en el infierno hoy,8,9,0.024444580078125,False,0.009521484375,False
+TU-C,MT0003402538,Q3,Q3,Como un tonto regreso corriendo a casa,10,8,0.0208740234375,False,0.031005859375,False
+TU-C,MT0003435704,Q3,Q3,"Nos sentamos en silencio, dentro lloramos",11,11,0.033203125,False,0.0223388671875,False
+TU-C,MT0003440957,Q1,Q4,Telegrama Sam Telegrama Sam,7,5,0.04046630859375,False,0.00555419921875,False
+TU-C,MT0003496132,Q2,Q2,Y como E-Double estoy loco,8,6,0.002197265625,False,0.0,False
+TU-C,MT0003503243,Q2,Q2,"Te odio , carajo .",7,8,0.0072021484375,False,0.006591796875,False
+TU-C,MT0003649209,Q1,Q1,"Rock, rock, rock'n'roll de la escuela secundaria",14,12,0.019775390625,False,0.0206298828125,False
+TU-C,MT0003663435,Q1,Q1,"Tengo un rock and roll, tengo un corazón de rock and roll.",15,14,0.0418701171875,False,0.04071044921875,False
+TU-C,MT0003759483,Q4,Q4,"Hay entumecimiento, hay sentimiento",9,8,0.0240478515625,False,0.0240478515625,False
+TU-C,MT0003770678,Q4,Q3,Mentir (Aint ya),8,7,0.047698974609375,False,0.057098388671875,False
+TU-C,MT0003791678,Q1,Q4,Ba ba ba ba ba ba ba ba ba ba ba ba ba ba,14,12,0.0462646484375,False,0.012939453125,False
+TU-C,MT0003868349,Q4,Q4,A través de este desierto,7,6,0.002685546875,False,0.033935546875,False
+TU-C,MT0003903675,Q1,Q1,Una verdadera llamada muerta por el amor,9,11,0.03926658630371094,True,0.04210662841796875,False
+TU-C,MT0003965796,Q1,Q1,"Oh, oh, oh, oh, oh, oh, oh aah",16,14,0.02099609375,False,0.01318359375,False
+TU-C,MT0004254228,Q2,Q2,"Responsabilidad, vivo de cheque a cheque",9,7,0.00921630859375,False,0.0152587890625,False
+TU-C,MT0004293364,Q2,Q2,"T-shirt blanco - cheque, Goretex - cheque",13,13,0.013916015625,False,0.0072021484375,False
+TU-C,MT0004425744,Q1,Q1,"Oo-wee, cariño, has incendiado mi alma",13,14,0.024658203125,False,0.00537109375,False
+TU-C,MT0004459450,Q2,Q2,Nueve pequeños indios en fila .,9,11,0.013916015625,False,0.0045166015625,False
+TU-C,MT0004609722,Q3,Q3,¿He hecho algo malo?,7,8,0.0177001953125,False,0.0140380859375,False
+TU-C,MT0004692317,Q1,Q4,Ah-ah-ah,6,7,0.009674072265625,False,0.012115478515625,False
+TU-C,MT0004692456,Q1,Q1,Este sentimiento dentro,5,7,0.00787353515625,False,0.00665283203125,False
+TU-C,MT0004711079,Q1,Q3,"Pero luego quemé la casa, el chile estaba demasiado caliente.",15,16,0.01739501953125,False,0.01287841796875,False
+TU-C,MT0004867185,Q2,Q2,El gran hombre de Mek llora como mujeres y bebés.,13,14,0.01904296875,False,0.0008544921875,False
+TU-C,MT0004910983,Q3,Q3,Un rayo de luz llenará tu cabeza,10,9,0.118988037109375,False,0.011383056640625,False
+TU-C,MT0005001966,Q3,Q4,Consumiendo miedos en nuestros halos de fuego,12,10,0.03607177734375,False,0.00872802734375,False
+TU-C,MT0005033429,Q1,Q4,Que llamamos nuestro hogar,6,6,0.02886962890625,False,0.0135498046875,False
+TU-C,MT0005115042,Q3,Q3,Luego descubres más tarde que se preocupan tanto por ti,14,15,0.0419921875,False,0.01904296875,False
+TU-C,MT0005155949,Q3,Q3,Se convierte en verdadero amor,6,7,0.1417236328125,False,0.0286865234375,False
+TU-C,MT0005157804,Q4,Q4,Y anhelando el hogar celestial,10,8,0.008056640625,False,0.00390625,False
+TU-C,MT0005253065,Q3,Q3,Es una subida hasta el fondo.,8,8,0.036651611328125,False,0.02197265625,False
+TU-C,MT0005262725,Q3,Q4,Y abajo por Glenn de Brennan,8,9,0.0343017578125,False,0.018798828125,False
+TU-C,MT0005285696,Q4,Q4,¡Te mantendré a salvo!,8,7,0.0072021484375,False,0.005126953125,False
+TU-C,MT0005294278,Q3,Q4,Para recordarlo.,5,6,0.09228515625,False,0.00885009765625,False
+TU-C,MT0005404111,Q1,Q1,Y después de que nosamos buenos y grasos,11,9,0.023040771484375,False,0.0121917724609375,False
+TU-C,MT0005409948,Q2,Q2,"Saque todo su cerebro, donde sus putas cuelgan",13,12,0.0020751953125,False,0.010498046875,False
+TU-C,MT0005469880,Q1,Q4,"En una súplica llorosa, me miró a la cara",15,15,0.05462646484375,False,0.01641845703125,False
+TU-C,MT0005556630,Q4,Q4,"Las nubes empapadas de lluvia son difíciles de explicar a la tierra de abajo,",19,18,0.0341796875,False,0.0478515625,False
+TU-C,MT0005625762,Q1,Q1,"Muévete, Range Rover.",8,9,0.02642822265625,False,0.03167724609375,False
+TU-C,MT0005638160,Q2,Q2,Reza por el diluvio,7,8,0.020263671875,False,0.01080322265625,False
+TU-C,MT0005695311,Q4,Q4,Voy a llorar mis lágrimas en la lluvia,12,13,0.170166015625,False,0.049072265625,False
+TU-C,MT0005751512,Q2,Q2,Bebé hace un camino para nuestra generación ciega a los colores,15,13,0.026397705078125,False,0.009695053100585938,False
+TU-C,MT0005826176,Q2,Q4,¡Vudú!,6,6,0.02435302734375,False,0.01300048828125,False
+TU-C,MT0005828366,Q4,Q4,Llora sólo santo,5,6,0.00799560546875,False,0.00909423828125,False
+TU-C,MT0005884980,Q4,Q4,"O noche, divina, o noche",8,9,0.02880859375,False,0.01171875,False
+TU-C,MT0006007936,Q2,Q2,Lo que se llama congelado elegido,3,5,0.0010986328125,False,0.03125,False
+TU-C,MT0006037085,Q4,Q4,Y en medio de la risa llora,10,12,0.1534423828125,False,0.0108642578125,False
+TU-C,MT0006051812,Q3,Q1,"Sí, sí, sí, sí",8,10,0.03839111328125,False,0.039398193359375,False
+TU-C,MT0006129774,Q4,Q4,¿Será mi suerte ganarte?,9,10,0.001708984375,False,0.064697265625,False
+TU-C,MT0006137300,Q4,Q4,"Señor, cuando llegue a casa, mi Salvador me uniré",13,13,0.028076171875,False,0.006103515625,False
+TU-C,MT0006164654,Q4,Q3,"Es un largo, largo camino hasta Reno, Nevada",11,12,0.0338134765625,False,0.01824951171875,False
+TU-C,MT0006171393,Q3,Q3,Pero no pude encontrarte.,7,7,0.0206298828125,False,0.0274658203125,False
+TU-C,MT0006256204,Q2,Q2,Queimando las tiendas de la fila .,10,9,0.01409912109375,False,0.0035400390625,False
+TU-C,MT0006367176,Q1,Q1,"Cariño, encontrarás",5,6,0.004634857177734375,False,0.020170211791992188,True
+TU-C,MT0006391732,Q2,Q2,Rey del estereo,5,6,0.00689697265625,False,0.01666259765625,False
+TU-C,MT0006400514,Q3,Q3,Me encontré con un carnicero,9,9,0.01171875,False,0.0323486328125,False
+TU-C,MT0006410285,Q3,Q4,"Salgo, salgo del infierno",9,8,0.03082275390625,False,0.0062255859375,False
+TU-C,MT0006431807,Q1,Q2,"Dijo que alguien ha sido baleado, alguien ha sido abusado",15,15,0.0396728515625,False,0.009521484375,False
+TU-C,MT0006514225,Q1,Q4,Cielo de anhelo y vacío (un sueño de vida),15,13,0.0316162109375,False,0.0086669921875,False
+TU-C,MT0006552038,Q2,Q2,"En el maletero de un coche""",9,7,0.00921630859375,False,0.005340576171875,False
+TU-C,MT0006587635,Q2,Q2,He sido construido .,6,8,0.00366973876953125,False,0.0057373046875,False
+TU-C,MT0006640142,Q2,Q2,Yo no amo a Selassie ¿es Dios Negro o qué?,15,13,0.0326080322265625,False,0.0574798583984375,False
+TU-C,MT0006695707,Q2,Q2,Y nos hace beber el vino envenenado para fornicar con nuestros reyes,5,7,0.00213623046875,False,0.0123291015625,False
+TU-C,MT0006773580,Q2,Q2,Donde el odio gobierna supremo,8,8,0.007080078125,False,0.0054931640625,False
+TU-C,MT0006843007,Q1,Q4,Y cuando estoy contigo no hay bien ni mal,10,12,0.006378173828125,False,0.031524658203125,False
+TU-C,MT0006993597,Q1,Q1,"El amor es su única felicidad, sí.",10,10,0.096435546875,False,0.0185699462890625,False
+TU-C,MT0007013069,Q1,Q1,"Aplausos, aplausos, aplausos",10,10,0.0145263671875,False,0.0130615234375,False
+TU-C,MT0007067293,Q1,Q4,Las niñas crecen en lo alto para ir topless en,13,13,0.050445556640625,False,0.01788330078125,False
+TU-C,MT0007075838,Q2,Q2,"La Nina, la pinta, la Santa María",10,9,0.007080078125,False,0.01025390625,False
+TU-C,MT0007087238,Q4,Q4,El fuego es cálido y los espíritus brillantes,13,12,0.01318359375,False,0.00439453125,False
+TU-C,MT0007109938,Q2,Q2,"Me voy a sentar en la cima del mundo, y mierda en Brandy y Mase",20,20,0.030517578125,False,0.0164794921875,False
+TU-C,MT0007199330,Q4,Q4,Las montañas se derriten como la cera delante del Señor.,14,13,0.0054931640625,False,0.010986328125,False
+TU-C,MT0007379700,Q2,Q3,Desesperados en busca de la condena,9,11,0.05195426940917969,False,0.008062362670898438,False
+TU-C,MT0007401605,Q2,Q2,Mi redención está en tu muerte.,9,11,0.007568359375,False,0.010009765625,False
+TU-C,MT0007413949,Q2,Q2,"Crisis, cerca de la muerte",8,8,0.005859375,False,0.01654052734375,False
+TU-C,MT0007421674,Q2,Q3,Vengo deslizándome,7,6,0.012298583984375,False,0.0048828125,False
+TU-C,MT0007433643,Q4,Q3,Sólo para hacer de este muelle mi hogar,11,11,0.014068603515625,False,0.0311126708984375,False
+TU-C,MT0007438571,Q3,Q3,Y cuando pedí una habitación separada,8,10,0.01348876953125,False,0.0029296875,False
+TU-C,MT0007477802,Q3,Q3,Sí lloró cubierto a cubierto,9,10,0.09136962890625,False,0.0301513671875,False
+TU-C,MT0007644103,Q1,Q4,"No, no puedo parar, no, no, no, no, no",16,16,0.08123779296875,False,0.07958984375,False
+TU-C,MT0007766156,Q4,Q4,Nunca supe de qué se trata el amor,10,9,0.006011962890625,False,0.010986328125,False
+TU-C,MT0007780572,Q2,Q2,El odio,2,4,0.00372314453125,False,0.0072021484375,False
+TU-C,MT0007785837,Q4,Q1,De dónde vas a venir,6,8,0.007568359375,False,0.02764892578125,False
+TU-C,MT0007818252,Q2,Q2,"Me he ido, abandonado (me he ido, abandonado)",13,11,0.016557693481445312,True,0.015298843383789062,True
+TU-C,MT0007859380,Q1,Q1,"Ella dijo: ""Cariño, se entiende",11,11,0.0159912109375,False,0.01324462890625,False
+TU-C,MT0007868583,Q1,Q2,Mmm-hombre,6,8,0.0257568359375,False,0.010986328125,False
+TU-C,MT0007991638,Q2,Q2,"Descompónete, gusano.",9,7,0.01141357421875,False,0.0035400390625,False
+TU-C,MT0008029439,Q1,Q1,Un hombre de gran alcance .,7,7,0.0050048828125,False,0.004638671875,False
+TU-C,MT0008084656,Q2,Q2,El payaso que llaman Pennywise,9,9,0.008758544921875,False,0.00634765625,False
+TU-C,MT0008113039,Q1,Q4,Me estoy apresurando pero al menos tengo que preguntar,11,12,0.026882171630859375,False,0.012365341186523438,False
+TU-C,MT0008121446,Q3,Q4,Corriendo lejos de aquí,6,5,0.0072021484375,False,0.0223388671875,False
+TU-C,MT0008131425,Q1,Q4,"Danke Schoen, cariño, danke Schoen,",13,11,0.0672607421875,False,0.128173828125,False
+TU-C,MT0008211502,Q1,Q1,"Te mueves hacia arriba, te mueves hacia atrás",12,10,0.1666717529296875,True,0.1347503662109375,False
+TU-C,MT0008236217,Q1,Q4,"Me siento bien, me siento bien",8,9,0.096466064453125,False,0.0889892578125,False
+TU-C,MT0008276763,Q1,Q4,El café negro fuera . Me encanta .,9,10,0.0675506591796875,False,0.0135650634765625,False
+TU-C,MT0008352590,Q2,Q2,¿De cómo puedes hacer que fume un palo de cáncer?,2,4,0.007568359375,False,0.042266845703125,False
+TU-C,MT0008401073,Q1,Q1,Toma esa barbacoa y el chile .,12,14,0.0052490234375,False,0.003662109375,False
+TU-C,MT0008493270,Q3,Q1,Ah ah ah ah,5,7,0.0093994140625,False,0.00775146484375,False
+TU-C,MT0008530652,Q4,Q3,En un océano de deseos,8,10,0.01318359375,False,0.0069580078125,False
+TU-C,MT0008570712,Q2,Q1,Es el corazón de un campeón (es el corazón de mí),15,14,0.0233154296875,False,0.0330810546875,False
+TU-C,MT0008596505,Q4,Q4,Mamá besando a Papá Noel anoche,11,10,0.022705078125,False,0.0186767578125,False
+TU-C,MT0008632122,Q1,Q4,Como un pájaro en un ganado ganado ganado ganado,11,9,0.034423828125,False,0.00537109375,False
+TU-C,MT0008734289,Q2,Q3,labios helados,5,6,0.0008544921875,False,0.0194091796875,False
+TU-C,MT0008794071,Q4,Q4,Nace el Rey de Israel,7,6,0.01177978515625,False,0.01715087890625,False
+TU-C,MT0008813307,Q3,Q3,Y luego se salvó misteriosamente.,9,10,0.017822265625,False,0.082763671875,False
+TU-C,MT0008819987,Q4,Q4,para conocer a mi Salvador,6,7,0.03478240966796875,True,0.01366424560546875,False
+TU-C,MT0008891523,Q1,Q4,Ya nadie recibe mucho amor.,7,8,0.0040283203125,False,0.020751953125,False
+TU-C,MT0008969183,Q3,Q3,Tiene que doler un poco.,8,7,0.001953125,False,0.0096435546875,False
+TU-C,MT0009117202,Q2,Q1,El dinero de mi hombre lo hizo...,9,10,0.050537109375,False,0.002349853515625,False
+TU-C,MT0009164605,Q1,Q1,Saliendo contigo,5,6,0.007232666015625,False,0.02582550048828125,False
+TU-C,MT0009213083,Q1,Q1,Tan caliente que vamos a necesitar un poco de lluvia aquí,12,14,0.027587890625,False,0.013671875,False
+TU-C,MT0009263768,Q3,Q4,La querida Abby tiene un buen consejo.,10,9,0.0562744140625,False,0.03900146484375,False
+TU-C,MT0009300582,Q3,Q3,"Y a casa, lo que se ha encontrado",10,8,0.0098876953125,False,0.004638671875,False
+TU-C,MT0009311775,Q2,Q3,Demasiado tarde también Dime que se acabó ahora,13,11,0.010894775390625,False,0.009979248046875,False
+TU-C,MT0009346128,Q2,Q1,Esa gorra azul de Topshop que llevas es agradable.,15,15,0.011016845703125,False,0.0341796875,False
+TU-C,MT0009348908,Q2,Q2,¿Y qué carajo significa eso para nosotros?,10,11,0.001983642578125,False,0.002685546875,False
+TU-C,MT0009360971,Q2,Q2,"Bang, sucedió.",6,8,0.004913330078125,False,0.0066680908203125,False
+TU-C,MT0009368615,Q3,Q3,Me he ido por ti atrás,7,8,0.02197265625,False,0.006591796875,False
+TU-C,MT0009378909,Q1,Q1,"Ooh, me han chupado (supido)",13,11,0.0184783935546875,False,0.01153564453125,False
+TU-C,MT0009521580,Q3,Q3,Quita estos sentimientos porque me están derribando,11,10,0.0167236328125,False,0.0225830078125,False
+TU-C,MT0009619048,Q3,Q4,Frío como hielo,7,6,0.031524658203125,True,0.0471649169921875,True
+TU-C,MT0009781899,Q3,Q3,Y me molesta.,6,7,0.0057373046875,False,0.0125732421875,False
+TU-C,MT0009872131,Q2,Q4,"Ride adelante, viaje adelante.",8,6,0.0299072265625,False,0.00640869140625,False
+TU-C,MT0010290785,Q4,Q4,¡Ha nacido el Rey de Israel!,9,10,0.0142822265625,False,0.00537109375,False
+TU-C,MT0010290788,Q4,Q4,"La noche oscura se despierta, la gloria se rompe,",14,12,0.011962890625,False,0.010009765625,False
+TU-C,MT0010305995,Q4,Q4,"Gozoso y triunfante,",9,8,0.0062255859375,False,0.00537109375,False
+TU-C,MT0010310894,Q2,Q2,El niño de la radiación busca el trono,10,11,0.0029296875,False,0.008056640625,False
+TU-C,MT0010310897,Q2,Q2,"Derecho de nacimiento, asesinato",6,5,0.0045166015625,False,0.00347900390625,False
+TU-C,MT0010310899,Q2,Q2,"Inocentes inocentes, mentiras de los decadentes",12,13,0.0172119140625,False,0.0087890625,False
+TU-C,MT0010369823,Q2,Q2,Indoctrinado,5,6,0.0025634765625,False,0.0057373046875,False
+TU-C,MT0010392442,Q1,Q4,¿Es de extrañar que mi corazón esté lleno de alegría?,14,15,0.0234375,False,0.035888671875,False
+TU-C,MT0010405928,Q2,Q2,"Violencia que inflige dolor, los funerarios salvajes niegan",16,16,0.01983642578125,False,0.02020263671875,False
+TU-C,MT0010548963,Q1,Q4,"El amor no es fácil, pero es bastante difícil.",11,13,0.0096435546875,False,0.18328857421875,False
+TU-C,MT0010616215,Q2,Q2,"Una nueva puta de trasero, que es el negro con el nuevo negro",16,17,0.0069580078125,False,0.0074462890625,False
+TU-C,MT0010624346,Q2,Q2,"Estrecho G's, dinero y propiedades",11,9,0.004150390625,False,0.00732421875,False
+TU-C,MT0010687397,Q2,Q2,Cierto de su destino,6,5,0.012359619140625,False,0.0091552734375,False
+TU-C,MT0010701929,Q3,Q3,"¿Por qué no, por qué no te quedas atrás?",14,14,0.0084228515625,False,0.049072265625,False
+TU-C,MT0010706869,Q1,Q1,Hazlo bien.,5,6,0.01556396484375,False,0.0145263671875,False
+TU-C,MT0010751134,Q3,Q3,Escondo las lágrimas que esperan hasta,9,9,0.030029296875,False,0.002197265625,False
+TU-C,MT0010753520,Q3,Q3,Me siento infeliz,4,5,0.002685546875,False,0.002685546875,False
+TU-C,MT0010754290,Q1,Q1,Y me desaliento,6,6,0.0806427001953125,False,0.0458831787109375,False
+TU-C,MT0010978213,Q2,Q2,"El líder de la banda lo disparó, el rapero Derek Jeter.",17,18,0.020751953125,False,0.00732421875,False
+TU-C,MT0011069243,Q3,Q3,Siempre tenemos que decir adiós.,9,8,0.08746337890625,False,0.01123046875,False
+TU-C,MT0011145388,Q2,Q2,"El hijo de puta está tan loco, trastornado.",13,11,0.0126953125,False,0.009521484375,False
+TU-C,MT0011353873,Q2,Q3,"Juró a lo mejor, oh juró a vengarse, oh",16,18,0.01678466796875,False,0.0186767578125,False
+TU-C,MT0011376343,Q4,Q2,"Temer a un Rasta de primer nivel, original",12,10,0.0126953125,False,0.023193359375,False
+TU-C,MT0011387901,Q2,Q3,Su ventana del dormitorio,6,5,0.006374359130859375,False,0.006160736083984375,False
+TU-C,MT0011403548,Q4,Q3,Después de tomar cada desvío,8,9,0.00634765625,False,0.0159912109375,False
+TU-C,MT0011739779,Q1,Q4,"Cariño , sé amable porque estoy loco por ti .",12,10,0.06536865234375,False,0.026123046875,False
+TU-C,MT0011821215,Q1,Q4,Por cada vez que te voy a hacer mío,10,9,0.033203125,False,0.01507568359375,False
+TU-C,MT0011909571,Q1,Q4,"Cuando llegue a casa, sí.",7,8,0.02960205078125,False,0.0050048828125,False
+TU-C,MT0011924316,Q2,Q2,"El día del juicio, Alá llama,",10,12,0.02716064453125,False,0.00946044921875,False
+TU-C,MT0011928183,Q1,Q4,"Me cogiste la mano y, oh baby, qué frío",13,14,0.0426025390625,False,0.02691650390625,False
+TU-C,MT0011975274,Q2,Q2,Mis chicas fueron a su habitación para hacer la obra.,5,4,0.0086669921875,False,0.0035400390625,False
+TU-C,MT0012000832,Q4,Q4,Canta abajo a un babilónico,8,7,0.01361083984375,False,0.0162353515625,False
+TU-C,MT0012028572,Q2,Q2,Bajamos del avión .,7,9,0.00543212890625,False,0.00775146484375,False
+TU-C,MT0012030545,Q2,Q2,Cubo de hielo la perra asesina peeler de sombrero,17,17,0.0032958984375,False,0.00146484375,False
+TU-C,MT0012031327,Q2,Q2,"maldita tripulación, maldita mafia",10,12,0.013671875,False,0.003662109375,False
+TU-C,MT0012033786,Q2,Q2,"Y el pene de Eazy, huele como la mierda de MC Ren.",18,17,0.02099609375,False,0.0050048828125,False
+TU-C,MT0012034242,Q4,Q4,Al refugio de este círculo de amigos,8,7,0.013671875,False,0.009033203125,False
+TU-C,MT0012159808,Q4,Q4,Como mis pensamientos vuelven a parpadear a mi vieja llama,17,15,0.0177001953125,False,0.0089111328125,False
+TU-C,MT0012333553,Q4,Q3,Elegancia y decadencia,6,6,0.03155517578125,False,0.04254150390625,False
+TU-C,MT0012334245,Q1,Q3,No mientas cuando estás sufriendo por dentro,10,9,0.0738372802734375,False,0.015411376953125,False
+TU-C,MT0012639323,Q1,Q4,"y su propio sudor huele mejor,",10,11,0.0139312744140625,False,0.0084381103515625,False
+TU-C,MT0012644193,Q4,Q4,Y en algún lugar profundo dentro escucho susurros de anhelos,16,17,0.02227783203125,False,0.017578125,False
+TU-C,MT0012738934,Q2,Q2,Y yo he tenido escag,7,7,0.00177001953125,False,0.0147705078125,False
+TU-C,MT0012863101,Q1,Q3,Espera en tu rincón hasta que sople esa brisa,13,14,0.02838134765625,False,0.02044677734375,False
+TU-C,MT0012865192,Q2,Q2,"Acabo de conocer a una chica en Boston, le pregunté su nombre.",17,18,0.036060333251953125,False,0.033191680908203125,False
+TU-C,MT0013070871,Q3,Q3,Fui a tu boda aunque estaba asustado.,12,12,0.0079345703125,False,0.0111083984375,False
+TU-C,MT0013161246,Q3,Q3,Tener que alejarse,7,6,0.024883270263671875,False,0.073638916015625,False
+TU-C,MT0013186132,Q1,Q1,No hay dinero .,5,7,0.010350227355957031,False,0.0048274993896484375,False
+TU-C,MT0013219857,Q3,Q3,"Señor, Señor, Señor, Señor, Señor, Señor, Señor",14,12,0.12841796875,False,0.0169677734375,False
+TU-C,MT0013280170,Q4,Q4,¿Qué vas a hacer con el viejo Jim Crow?,12,11,0.11346435546875,False,0.010223388671875,False
+TU-C,MT0013613711,Q2,Q2,Reino de la muerte . ¿Cuál es el último comando ?,14,14,0.00634765625,False,0.007568359375,False
+TU-C,MT0013637631,Q1,Q1,"Ba-dee-ya (Dee-ya, dee-ya), digamos, ¿recuerdas?",12,12,0.0,False,0.01165771484375,False
+TU-C,MT0013795989,Q1,Q1,Ad Rock también conocido como cheddar afilado,12,12,0.08544921875,False,0.0634765625,False
+TU-C,MT0013800071,Q1,Q1,"Esta noche, seré tu chica traviesa.",11,13,0.00244140625,False,0.008056640625,False
+TU-C,MT0013868618,Q3,Q3,Tienes que saber que mi vida se ha ido al infierno.,15,13,0.02978515625,False,0.0155029296875,False
+TU-C,MT0013924254,Q1,Q4,Casa en el campo,4,5,0.00701904296875,False,0.00701904296875,False
+TU-C,MT0013955066,Q4,Q4,Feria de Scarborough,5,5,0.010986328125,False,0.010986328125,False
+TU-C,MT0014118699,Q3,Q3,Es porque te amo más de todo.,8,10,0.0352783203125,False,0.0146484375,False
+TU-C,MT0014135173,Q2,Q3,El sabor del vanadio,6,8,0.009199380874633789,False,0.014661550521850586,True
+TU-C,MT0014584473,Q3,Q4,"Tren, tren, viene abajo, abajo de la línea",12,12,0.055419921875,False,0.0447998046875,False
+TU-C,MT0014615863,Q2,Q2,"Bun be es el nombre, UGK es el clic",12,11,0.0054931640625,False,0.007080078125,False
+TU-C,MT0014665667,Q3,Q4,"Estarás bien, con tu Navidad de blanco",10,9,0.036865234375,False,0.0146484375,False
+TU-C,MT0014693814,Q3,Q4,Siguiendo la corriente de terciopelo,10,8,0.05411529541015625,True,0.01747894287109375,False
+TU-C,MT0014948707,Q2,Q2,Los negros famosos hacen que el stretcha te alcance rápidamente.,13,11,0.006591796875,False,0.003173828125,False
+TU-C,MT0014974957,Q2,Q2,De un presidente descarrilado,7,5,0.0047607421875,False,0.0028076171875,False
+TU-C,MT0014980594,Q2,Q2,Como un adicto,5,7,0.004150390625,False,0.0047607421875,False
+TU-C,MT0015506396,Q4,Q4,"De santa ira,",5,7,0.027099609375,False,0.025665283203125,False
+TU-C,MT0015511866,Q1,Q4,Señor de la danza,5,7,0.0175933837890625,False,0.0080718994140625,False
+TU-C,MT0015599764,Q3,Q4,Y suministrado a nuestro hambre,8,7,0.00750732421875,False,0.0207977294921875,False
+TU-C,MT0015665796,Q3,Q3,El tren de medianoche está llorando bajo,12,11,0.0213623046875,False,0.0628662109375,False
+TU-C,MT0015694671,Q3,Q3,"Si dejo aquí está hecho, me voy, eso es todo.",14,14,0.03009033203125,False,0.016845703125,False
+TU-C,MT0015962332,Q2,Q2,Un engañoso hijo de puta siempre corre a su hermano cuando está encendido.,18,16,0.079833984375,False,0.01318359375,False
+TU-C,MT0016897938,Q4,Q4,Divino,3,4,0.005859375,False,0.015625,False
+TU-C,MT0016932218,Q4,Q4,Rápido abajo la chimenea esta noche,10,8,0.0078125,False,0.0123291015625,False
+TU-C,MT0016971741,Q1,Q1,Bebé sólo golpeó mi celular,9,9,0.0350341796875,False,0.006591796875,False
+TU-C,MT0018029465,Q1,Q3,"Oh-whoa-whoa, yo, no puedo esperar a verte de nuevo",18,18,0.037872314453125,False,0.04901123046875,False
+TU-C,MT0018651126,Q1,Q3,"He visto a un creyente, he visto a Moisés vestido de rojo",15,16,0.1209259033203125,False,0.012237548828125,False
+TU-C,MT0026135542,Q1,Q3,Te tengo en lo profundo de mi corazón.,10,8,0.049560546875,False,0.012176513671875,False
+TU-C,MT0026520343,Q2,Q2,"Demasiado feo (demasiado feo, demasiado feo)",17,18,0.021213531494140625,True,0.024997711181640625,True
+TU-C,MT0026727455,Q1,Q1,"Ooh, ooh, ooh, ooh, ooh, ooh,",19,17,0.015869140625,False,0.015625,False
+TU-C,MT0026753827,Q1,Q4,Yo creo en el amor,6,8,0.0205078125,False,0.01171875,False
+TU-C,MT0026776967,Q4,Q4,No podemos pagar ninguna iglesia elegante.,8,10,0.02276611328125,False,0.0263671875,False
+TU-C,MT0026805049,Q1,Q4,Quiero darte todo .,7,8,0.0250244140625,False,0.071533203125,False
+TU-C,MT0026898936,Q2,Q2,"Janie es una nazi, nazi.",9,7,0.01226806640625,False,0.01007080078125,False
+TU-C,MT0026985012,Q2,Q2,El más buscado de AmeriKKKa,10,11,0.002197265625,False,0.013916015625,False
+TU-C,MT0026987140,Q2,Q2,En mi civic o en este negocio del espectáculo,11,11,0.0057373046875,False,0.0108642578125,False
+TU-C,MT0027072382,Q1,Q1,Mereces lo mejor de la vida.,9,9,0.0079345703125,False,0.008514404296875,False
+TU-C,MT0027075208,Q2,Q2,"""Mi nominado Baphomet"", venga a bailar conmigo",15,15,0.052154541015625,False,0.015350341796875,False
+TU-C,MT0027149420,Q1,Q1,"Juega, vamos a tocar esa canción,",10,10,0.017333984375,False,0.009765625,False
+TU-C,MT0027182657,Q3,Q3,Así que te gané hasta el golpe,10,8,0.03515625,False,0.0140380859375,False
+TU-C,MT0027317557,Q2,Q2,"El dinero, el dinero",6,5,0.00946044921875,False,0.00201416015625,False
+TU-C,MT0027976714,Q4,Q4,Hay un oh tan hambriento anhelo ardiendo dentro de mí,16,14,0.056884765625,False,0.066162109375,False
+TU-C,MT0028241237,Q1,Q4,Me golpearon incompletamente .,7,5,0.035614013671875,False,0.013946533203125,False
+TU-C,MT0028293340,Q4,Q4,Caminé por una calle solitaria,8,7,0.05584716796875,False,0.0230255126953125,False
+TU-C,MT0028335228,Q4,Q4,Es como si todos mis sueños se hicieran realidad,11,12,0.01416015625,False,0.03436279296875,False
+TU-C,MT0028617797,Q2,Q2,Sangrado,4,5,0.0025634765625,False,0.0096435546875,False
+TU-C,MT0028694655,Q4,Q4,"Cherry, cherry, te conseguiré todavía",10,11,0.042236328125,False,0.04736328125,False
+TU-C,MT0028698324,Q3,Q3,Y hacer que el dinero desaparezca,8,7,0.0455474853515625,True,0.0306396484375,True
+TU-C,MT0028772639,Q2,Q2,Bajo abajo abajo abajo abajo,6,6,0.01416015625,False,0.0081787109375,False
+TU-C,MT0029065626,Q1,Q4,Lavarse en un cubo de barro,9,7,0.01859283447265625,False,0.0143890380859375,False
+TU-C,MT0030007733,Q4,Q4,"Y la Palabra estaba con Jah (Señor de los Señores, aleluya, aleluya)",24,22,0.0247802734375,False,0.0299072265625,False
+TU-C,MT0030160582,Q2,Q2,"Oh Isis, Oh Tuthmosis, Oh Sun Ra",14,15,0.018707275390625,False,0.057647705078125,False
+TU-C,MT0030327630,Q2,Q2,Al diablo con ellos y su ley .,9,10,0.0051727294921875,False,0.007049560546875,False
+TU-C,MT0030369896,Q4,Q4,¿Quién sabe lo que pasa en su mente?,11,9,0.0362548828125,False,0.0263671875,False
+TU-C,MT0030484925,Q1,Q1,Yo vuelvo a casa.,7,6,0.0433349609375,False,0.01953125,False
+TU-C,MT0030504803,Q3,Q4,Reina de Luxemburgo,6,8,0.010986328125,False,0.03839111328125,False
+TU-C,MT0031618741,Q4,Q3,Y entra su príncipe encantador,7,9,0.06304931640625,False,0.01055908203125,False
+TU-C,MT0031626819,Q4,Q3,"Trae tu amor a mí, no lo envíes.",13,15,0.0662841796875,False,0.0423583984375,False
+TU-C,MT0031693432,Q3,Q3,Tomé el primer avión y volé a casa volando,13,13,0.020263671875,False,0.0145263671875,False
+TU-C,MT0031826774,Q4,Q4,De Dios nuestro Padre Celestial,8,7,0.0460205078125,False,0.0037841796875,False
+TU-C,MT0032048707,Q4,Q4,"Pero soy muy perezoso, no quiero vagar, me quedo en casa por la noche",21,20,0.0537109375,False,0.029541015625,False
+TU-C,MT0032060949,Q4,Q3,Sigue rodando con el flujo,8,8,0.024658203125,False,0.0089111328125,False
+TU-C,MT0032157716,Q2,Q2,Un hijo de puta estúpido dijo que le debía,12,13,0.0068359375,False,0.0345458984375,False
+TU-C,MT0033226848,Q3,Q3,Prueba que está más cerca,8,7,0.011962890625,False,0.00384521484375,False
+TU-C,MT0033391277,Q4,Q4,"Augusto, debe morir,",6,8,0.16412353515625,False,0.036865234375,False
+TU-C,MT0033733581,Q4,Q4,Canta abajo a un babilónico,8,10,0.013671875,False,0.02197265625,False
+TU-C,MT0033958450,Q1,Q4,Es el pequeño San Nic... el pequeño San Nic...,12,12,0.01531982421875,False,0.01068115234375,False
+TU-C,MT0034574251,Q3,Q2,"Oh , se humedece en sus pantalones y cae de su taburete",18,18,0.014312744140625,False,0.021942138671875,False
+TU-C,MT0034670435,Q2,Q2,En mayhems tirade,6,8,0.00958251953125,False,0.00726318359375,False
+TU-C,MT0034694413,Q2,Q2,"Tú pagas tus cuotas , pero a quién pagas ?",13,13,0.007904052734375,False,0.019927978515625,False
+TU-C,MT0034992204,Q4,Q4,Bienvenido a mi felicidad.,8,10,0.0264892578125,False,0.0147705078125,False
+TU-C,MT0034996484,Q2,Q3,¡Vete de mi camino!,10,12,0.0162353515625,False,0.0258331298828125,False
+TU-C,MT0035332835,Q2,Q2,En el sufrimiento,4,6,0.00469970703125,False,0.00384521484375,False
+MT-C,L017-133,Q2,Q2,Conducido,3,2,0.008056640625,False,0.00238037109375,False
+MT-C,L020-162,Q3,Q3,¿Es el frío que dejaste?,9,8,0.0048828125,False,0.02099609375,False
+MT-C,L036-118,Q1,Q1,"Bueno, sacuda, sacuda, sacuda, bebé ahora",15,15,0.0244140625,False,0.0244140625,False
+MT-C,L073,Q2,Q3,Alimentándose del caos,6,5,0.0145263671875,False,0.00567626953125,False
+MT-C,L198,Q4,Q4,O está renunciando o está loco,8,6,0.029205322265625,False,0.141571044921875,True
+MT-C,MT0000059269,Q3,Q3,"Rosa de Mexicali, deja de llorar, te quiero",13,14,0.0380859375,False,0.125244140625,False
+MT-C,MT0000091401,Q1,Q1,"Ella va ooh woppa dodalada, ooh, ooh",15,16,0.043701171875,False,0.043701171875,False
+MT-C,MT0000091781,Q3,Q3,Encierro mi vestido.,7,9,0.0521240234375,False,0.2425537109375,False
+MT-C,MT0000095414,Q3,Q4,Espero la noche.,6,5,0.016448974609375,False,0.017486572265625,False
+MT-C,MT0000103874,Q1,Q1,Enviado desde el cielo,7,9,0.02086639404296875,False,0.00940704345703125,False
+MT-C,MT0000119701,Q4,Q4,"Como glorioso, glamoroso",8,7,0.019287109375,False,0.094482421875,False
+MT-C,MT0000133200,Q2,Q2,"Decide, decide",5,6,0.0207061767578125,False,0.0114593505859375,False
+MT-C,MT0000146284,Q4,Q4,Voluntariamente me enamoré de ti,9,7,0.0147705078125,False,0.0267333984375,False
+MT-C,MT0000164441,Q4,Q4,Mi triunfo ha comenzado,6,6,0.0546875,False,0.05712890625,False
+MT-C,MT0000175597,Q3,Q3,"Tomó el polvo de Joan of Arc,",10,9,0.02703857421875,False,0.18280029296875,True
+MT-C,MT0000185601,Q1,Q1,Invoooooooooooooooooooooooolved,11,12,0.0888671875,False,0.0787353515625,False
+MT-C,MT0000192982,Q3,Q3,"Que la asesina que huyó, se parecía mucho a mí",14,13,0.0067138671875,False,0.00927734375,False
+MT-C,MT0000195705,Q4,Q4,De un amor que es libre,7,9,0.006591796875,False,0.02099609375,False
+MT-C,MT0000214287,Q3,Q4,Perdónalo . No sabe el camino .,11,11,0.1566162109375,False,0.22986602783203125,False
+MT-C,MT0000216849,Q2,Q2,¡Sal de la vida de mi maldita madre!,13,15,0.024169921875,False,0.017333984375,False
+MT-C,MT0000218346,Q4,Q4,El nombre del Señor es digno de ser alabado,10,8,0.04833984375,False,0.016845703125,False
+MT-C,MT0000255724,Q3,Q3,Las palabras perfectas nunca me pasaron por la cabeza,11,11,0.049072265625,False,0.0023193359375,False
+MT-C,MT0000258646,Q2,Q2,Suenaba como un cantante de una banda de death metal gay .,15,17,0.0152587890625,False,0.0069580078125,False
+MT-C,MT0000259235,Q3,Q3,"Y no sean conocidos por ningún nombre excepto ""deportados""",13,14,0.0035247802734375,False,0.00656890869140625,False
+MT-C,MT0000265621,Q4,Q4,Tan lejos,2,4,0.0205078125,False,0.0164794921875,False
+MT-C,MT0000268576,Q3,Q3,Me salvarás de ahogarme.,9,11,0.029541015625,False,0.0123291015625,False
+MT-C,MT0000283043,Q2,Q3,Despreza este sentimiento.,8,10,0.0067596435546875,False,0.004974365234375,False
+MT-C,MT0000310204,Q1,Q4,"Oh, mi amor, de un bebé llorando",12,12,0.03656005859375,False,0.0308837890625,False
+MT-C,MT0000325093,Q1,Q4,En las puntas de mis dedos,8,8,0.076904296875,False,0.07470703125,False
+MT-C,MT0000348553,Q4,Q4,Martini seco,3,5,0.020660400390625,False,0.056976318359375,False
+MT-C,MT0000391566,Q4,Q4,Aunque parecía tan largo,6,8,0.05218505859375,True,0.0152587890625,False
+MT-C,MT0000446304,Q3,Q3,Nunca supe el punto de No Return hasta que lo crucé.,16,14,0.0255126953125,False,0.01983642578125,False
+MT-C,MT0000456939,Q2,Q3,Suicidio,2,4,0.0516357421875,False,0.03521728515625,False
+MT-C,MT0000489470,Q4,Q3,Está bajo una sombra de azul,7,7,0.00634765625,False,0.0037841796875,False
+MT-C,MT0000515256,Q3,Q4,"Susurraré ""buenas noches"", apagaré la luz, y besaré mi almohada.",23,23,0.0037841796875,False,0.03125,False
+MT-C,MT0000526302,Q4,Q3,Triunfante,5,6,0.0065460205078125,False,0.00795745849609375,False
+MT-C,MT0000534539,Q3,Q3,Mi parte de la risa,7,8,0.018310546875,False,0.031982421875,False
+MT-C,MT0000540286,Q1,Q4,"No me importa, nunca descansas en el estante.",13,12,0.032989501953125,False,0.191558837890625,False
+MT-C,MT0000553622,Q3,Q3,La llama de los no inspirados...,8,6,0.0185546875,False,0.035888671875,False
+MT-C,MT0000599398,Q4,Q4,El cambio devuelve el éxito,7,8,0.027587890625,False,0.0087890625,False
+MT-C,MT0000603187,Q3,Q3,¿He soñado con esta creencia?,10,9,0.01788330078125,False,0.02789306640625,False
+MT-C,MT0000619767,Q3,Q3,"Cariño, hemos terminado (Cariño, hemos terminado)",13,15,0.032958984375,False,0.00439453125,False
+MT-C,MT0000630628,Q4,Q4,Mi hermana tiene sus auriculares en,8,6,0.005218505859375,False,0.007171630859375,False
+MT-C,MT0000633351,Q4,Q4,"No como un extraño, querida, sino mi propio verdadero amor.",14,14,0.006103515625,False,0.099609375,False
+MT-C,MT0000661250,Q3,Q3,Me han dado hasta el atardecer.,10,8,0.014892578125,False,0.01959228515625,False
+MT-C,MT0000661847,Q4,Q4,Con Dios como nuestro padre,6,7,0.019287109375,False,0.022705078125,False
+MT-C,MT0000670865,Q4,Q4,Como el anillo que dejó su dedo verde,10,12,0.009033203125,False,0.022705078125,False
+MT-C,MT0000707663,Q4,Q4,Ella simplemente no ve,5,5,0.0162353515625,False,0.1607666015625,False
+MT-C,MT0000714708,Q1,Q1,Hola Sr. DJ,5,5,0.018798828125,False,0.009765625,False
+MT-C,MT0000724357,Q2,Q2,"Con Boo y Gotti, Ferrari Negro y Caddillac Tah",15,14,0.014404296875,False,0.005859375,False
+MT-C,MT0000734482,Q4,Q3,Murmuros por debajo,6,4,0.019775390625,False,0.0433349609375,False
+MT-C,MT0000747666,Q3,Q3,Me siento como un tonto .,8,8,0.04058837890625,False,0.03656005859375,False
+MT-C,MT0000753074,Q4,Q1,Viene para llevarme a casa,8,8,0.0142822265625,False,0.01239013671875,False
+MT-C,MT0000762097,Q4,Q4,De Dios nuestro Padre Celestial,8,7,0.031982421875,False,0.031982421875,False
+MT-C,MT0000766316,Q1,Q1,"Mujer amor, hey hey hey, mujer amor, hey hey",15,13,0.051422119140625,False,0.02056884765625,False
+MT-C,MT0000775053,Q4,Q1,"Hmm, hmm, hmm, hmm",11,9,0.037109375,False,0.018798828125,False
+MT-C,MT0000776108,Q3,Q3,"Y cuántas veces debo brillar mis zapatos, oh Señor",13,11,0.0513916015625,False,0.0169677734375,False
+MT-C,MT0000783307,Q2,Q2,Al diablo con tus tatuajes.,9,10,0.0089111328125,False,0.0401611328125,False
+MT-C,MT0000832464,Q3,Q3,Este es el hotel del corazón,7,7,0.01904296875,False,0.0394287109375,False
+MT-C,MT0000853072,Q3,Q3,No hay presidentes muertos que podamos doblar,9,9,0.0723876953125,False,0.033447265625,False
+MT-C,MT0000863232,Q4,Q3,"A donde quiera que vayas,",8,8,0.02423095703125,False,0.00750732421875,False
+MT-C,MT0000871290,Q1,Q4,Y seguramente toda tu suciedad se convertirá en oro,12,13,0.0260009765625,False,0.060791015625,False
+MT-C,MT0000875520,Q1,Q1,Desenterro,4,6,0.03192138671875,False,0.00762939453125,False
+MT-C,MT0000886390,Q1,Q4,La promesa de un amor como nunca he conocido,10,12,0.028564453125,False,0.0279541015625,False
+MT-C,MT0000889229,Q3,Q2,Golpeadlos muertos .,7,8,0.03941774368286133,True,0.01336669921875,False
+MT-C,MT0000901959,Q4,Q4,"Hip-hop, hip-hop, el lenguaje del ferrocarril subterráneo",15,16,0.0125732421875,False,0.0384521484375,False
+MT-C,MT0000903225,Q4,Q4,Hola viejo amigo,4,4,0.018310546875,False,0.013427734375,False
+MT-C,MT0000950090,Q3,Q3,"Cariño , estás sanando .",8,10,0.00830078125,False,0.0087890625,False
+MT-C,MT0001032211,Q4,Q3,Mis amigos no cuentan hasta una mano.,9,10,0.0035400390625,False,0.006103515625,False
+MT-C,MT0001104467,Q3,Q3,Me encuentro con ese dolor de corazón como una pared,11,12,0.0211181640625,False,0.021728515625,False
+MT-C,MT0001137053,Q3,Q4,Estar brillando y inútil en un campo de nieve,12,12,0.001220703125,False,0.121002197265625,False
+MT-C,MT0001217651,Q1,Q1,"Chop-Chop, les encanta Chop-Chop, quieren",3,5,0.0,False,0.00390625,False
+MT-C,MT0001243097,Q4,Q4,Para guiarnos con la luz del amor,9,10,0.02099609375,False,0.01025390625,False
+MT-C,MT0001356476,Q1,Q1,Gastando todo mi dinero,7,8,0.01116943359375,False,0.01995849609375,False
+MT-C,MT0001356637,Q3,Q4,bebé bebé bebé bebé oh baby,8,8,0.04351806640625,False,0.05511474609375,False
+MT-C,MT0001376988,Q2,Q2,Donde el desgraciado agarra al rehén,11,13,0.007568359375,False,0.00872802734375,False
+MT-C,MT0001473158,Q2,Q2,"Ahora hijos de puta , déjenme oírlos decir hoe .",8,8,0.015625,False,0.0177001953125,False
+MT-C,MT0001494812,Q4,Q4,"Sí, sí, sí, sí, sí, sí",11,11,0.073486328125,False,0.024139404296875,False
+MT-C,MT0001497786,Q3,Q4,"La lluvia, la lluvia cae",7,8,0.02294921875,False,0.015869140625,False
+MT-C,MT0001518335,Q3,Q1,Resolverá su inseguridad,6,7,0.0937957763671875,False,0.009857177734375,False
+MT-C,MT0001523435,Q3,Q3,Pronto ese mar azul profundo,6,6,0.0157470703125,False,0.112548828125,False
+MT-C,MT0001566152,Q3,Q3,En el resplandor del crepúsculo veo,12,11,0.067138671875,False,0.07958984375,False
+MT-C,MT0001583214,Q2,Q2,El quebrantado y enfermo,8,9,0.0040283203125,False,0.0189208984375,False
+MT-C,MT0001594582,Q4,Q4,Voy a ser tu bebé esta noche.,10,9,0.051025390625,False,0.19512939453125,False
+MT-C,MT0001598710,Q3,Q3,"Al diablo todo, estoy terminado.",9,7,0.005615234375,False,0.0107421875,False
+MT-C,MT0001608499,Q3,Q3,Su boca en el metal,6,8,0.0341796875,False,0.0413818359375,False
+MT-C,MT0001615005,Q2,Q2,Me llenas la cabeza de mentiras interminables,10,8,0.0078125,False,0.0054931640625,False
+MT-C,MT0001624303,Q4,Q4,"Oh, bueno, fue genial mientras duró",10,8,0.0634765625,False,0.012939453125,False
+MT-C,MT0001638394,Q4,Q4,"El cielo, el Edén",7,8,0.0865478515625,False,0.1163330078125,False
+MT-C,MT0001661022,Q4,Q4,¡Feliz Navidad para ti!,8,10,0.06640625,False,0.015380859375,False
+MT-C,MT0001757676,Q1,Q4,"Está en casa, en el campo.",8,10,0.0065155029296875,False,0.0091400146484375,False
+MT-C,MT0001766004,Q2,Q2,Atrapado en la distinción entre la conciencia verbal y el rectangular,14,15,0.01409912109375,False,0.009765625,False
+MT-C,MT0001810607,Q3,Q3,"Sí, ella se ha ido de mí dejó mi corazón en la miseria",14,16,0.066009521484375,False,0.039947509765625,False
+MT-C,MT0001927015,Q1,Q1,"Papá, está haciendo el Jerk.",10,10,0.0126953125,False,0.0096435546875,False
+MT-C,MT0001934410,Q2,Q2,"Tu equipo es patrocinado por un bar gay, y tienes orgullo de equipo",16,15,0.1173095703125,False,0.017852783203125,False
+MT-C,MT0001938929,Q2,Q2,Estamados y presionados en la norma perfecta,12,11,0.003662109375,False,0.0118408203125,False
+MT-C,MT0001942272,Q4,Q4,Todas las lágrimas se secan,9,8,0.02294921875,False,0.021728515625,False
+MT-C,MT0001967655,Q4,Q4,"Mississippi, estás en mi mente,",8,10,0.0230712890625,False,0.03131103515625,False
+MT-C,MT0002006203,Q3,Q3,¿No es una pena?,7,9,0.0172119140625,False,0.058837890625,False
+MT-C,MT0002057142,Q3,Q3,Aqualung se siente pesado,7,8,0.0360107421875,False,0.02880859375,False
+MT-C,MT0002179342,Q1,Q4,"Jesús Tu amor es tan grande,",9,10,0.097808837890625,True,0.006683349609375,False
+MT-C,MT0002225477,Q2,Q2,O tal vez son las palabras de mi hombre Killa Black,13,12,0.00439453125,False,0.0096435546875,False
+MT-C,MT0002238737,Q4,Q3,Río salado,4,6,0.072967529296875,False,0.115020751953125,False
+MT-C,MT0002371970,Q4,Q3,Pasteado por la lengua de un mar verde como un escarabajo,16,14,0.0184326171875,False,0.0113525390625,False
+MT-C,MT0002390941,Q3,Q2,La enfermedad del orgullo.,6,7,0.00994873046875,False,0.03045654296875,False
+MT-C,MT0002538335,Q1,Q2,"Dem todavía dem regresar gwan como dem no importa, verlo",13,14,0.0313720703125,False,0.0181884765625,False
+MT-C,MT0002549047,Q3,Q3,Perdóname por mis pecados,8,10,0.0623779296875,False,0.010498046875,False
+MT-C,MT0002602057,Q2,Q1,Si me convierto en una estrella de cine,10,12,0.031005859375,False,0.034423828125,False
+MT-C,MT0002634024,Q3,Q3,Fui criado en el gueto de la ciudad,11,12,0.020263671875,False,0.0078125,False
+MT-C,MT0002761408,Q2,Q3,"Una belleza del pasado, se marchó en el calor",12,11,0.0579833984375,False,0.0494384765625,False
+MT-C,MT0002786674,Q1,Q4,Hershey y su barra de chocolate,9,9,0.05096435546875,False,0.08587646484375,False
+MT-C,MT0002803746,Q4,Q4,¿No vas a empacar tus maletas y irte?,12,10,0.0194091796875,False,0.0054931640625,False
+MT-C,MT0002846256,Q4,Q4,"Cuando me sonríes, lloro",9,10,0.113037109375,False,0.017333984375,False
+MT-C,MT0002903697,Q4,Q4,"En el Blue, Blue Heaven rendezvous",8,6,0.07275390625,False,0.060791015625,False
+MT-C,MT0002915967,Q3,Q3,Soy una mentirosa si digo que no lo soy.,13,13,0.0452880859375,False,0.05938720703125,False
+MT-C,MT0002962258,Q1,Q1,Porque cuando se trata de canteras soy conocido por nadar,12,13,0.024658203125,False,0.076904296875,False
+MT-C,MT0003019852,Q2,Q3,Nos quedamos en el curso nunca cayó de la pista,13,12,0.03369140625,False,0.0093994140625,False
+MT-C,MT0003025046,Q4,Q1,"Hermoso, hermoso, hermoso, hermoso Muchacho",14,14,0.030242919921875,False,0.05548095703125,False
+MT-C,MT0003131435,Q1,Q1,Cariño Te quiero tanto,6,8,0.01708984375,False,0.005615234375,False
+MT-C,MT0003163405,Q4,Q4,En mi corazón,4,5,0.0185546875,False,0.005126953125,False
+MT-C,MT0003209662,Q2,Q3,Drifting lentamente a la mente de Dub,10,10,0.037506103515625,False,0.0665283203125,False
+MT-C,MT0003287170,Q4,Q4,"Viene tu reino, se haga tu voluntad",10,9,0.0252685546875,False,0.0469970703125,False
+MT-C,MT0003309945,Q2,Q2,"Mi reino, mi dominio",5,7,0.004638671875,False,0.0093994140625,False
+MT-C,MT0003343422,Q3,Q3,Incómodo en mi silla fácil,8,9,0.006103515625,False,0.013671875,False
+MT-C,MT0003352308,Q3,Q3,Muerto y desaparecido,4,5,0.0107421875,False,0.0029296875,False
+MT-C,MT0003402538,Q3,Q3,Como un tonto regreso corriendo a casa,10,10,0.06005859375,False,0.033447265625,False
+MT-C,MT0003435704,Q3,Q3,"Intento llamarte, estás justo a mi lado.",12,11,0.021240234375,False,0.01025390625,False
+MT-C,MT0003440957,Q1,Q1,Nosa dorada Slim Nosa dorada Slim,9,10,0.0669097900390625,False,0.09930038452148438,True
+MT-C,MT0003496132,Q2,Q2,¡Cuál fue el precio de su cabeza!,11,10,0.0048828125,False,0.00439453125,False
+MT-C,MT0003503243,Q2,Q2,"Te odio , carajo .",7,7,0.01025390625,False,0.002685546875,False
+MT-C,MT0003649209,Q1,Q1,"Rock, rock, rock, rock, rock'n'roll escuela secundaria",16,14,0.060516357421875,False,0.013580322265625,False
+MT-C,MT0003663435,Q1,Q1,"Tengo un rock and roll, tengo un corazón de rock and roll.",15,16,0.0234375,False,0.00927734375,False
+MT-C,MT0003759483,Q4,Q4,Y no siento nada pero quiero ser real,9,9,0.03125,False,0.0186767578125,False
+MT-C,MT0003770678,Q4,Q3,Mentir (Aint ya),8,6,0.082794189453125,False,0.029937744140625,False
+MT-C,MT0003791678,Q1,Q4,Señor cielo azul,5,6,0.017822265625,False,0.027587890625,False
+MT-C,MT0003868349,Q4,Q4,A través de este desierto,7,7,0.001220703125,False,0.016357421875,False
+MT-C,MT0003903675,Q1,Q1,Rock ' n roll y cerveza,8,9,0.108856201171875,False,0.074676513671875,False
+MT-C,MT0003965796,Q1,Q1,"Oh, oh, oh, oh, oh, oh, oh aah",16,16,0.0048828125,False,0.012939453125,False
+MT-C,MT0004254228,Q2,Q2,"Responsabilidad, vivo de cheque a cheque",9,11,0.0107421875,False,0.021728515625,False
+MT-C,MT0004293364,Q2,Q2,"T-shirt blanco - cheque, Goretex - cheque",13,14,0.014404296875,False,0.010009765625,False
+MT-C,MT0004425744,Q1,Q1,"Bebé, bebé, bahía",9,7,0.0064697265625,False,0.0057373046875,False
+MT-C,MT0004459450,Q2,Q2,Ahí están .,5,6,0.005615234375,False,0.0030517578125,False
+MT-C,MT0004609722,Q3,Q3,¿Por qué están cayendo esas lágrimas hoy?,12,13,0.02099609375,False,0.0040283203125,False
+MT-C,MT0004692317,Q1,Q4,Nunca había mirado antes.,7,8,0.07171630859375,False,0.07098388671875,False
+MT-C,MT0004692456,Q1,Q1,Este sentimiento dentro,5,6,0.0113525390625,False,0.0257568359375,False
+MT-C,MT0004711079,Q1,Q3,"(Mañana, mañana, mañana es pronto suficiente para mí) Oba! Oba!",17,16,0.06298828125,False,0.0191650390625,False
+MT-C,MT0004867185,Q2,Q2,Yow .,4,6,0.005859375,False,0.0113525390625,False
+MT-C,MT0004910983,Q3,Q3,Un rayo de luz llenará tu cabeza,10,11,0.2149658203125,False,0.07147216796875,False
+MT-C,MT0005001966,Q3,Q4,Le llenaré el corazón de alegría,8,7,0.048828125,False,0.010986328125,False
+MT-C,MT0005033429,Q1,Q4,Granja de animales,4,6,0.00946044921875,False,0.0206298828125,False
+MT-C,MT0005115042,Q3,Q3,"Sé que me equivoqué, cariño, la forma en que dudé de ti.",19,19,0.024658203125,False,0.05859375,False
+MT-C,MT0005155949,Q3,Q3,Se convierte en verdadero amor,6,7,0.1796875,False,0.059326171875,False
+MT-C,MT0005157804,Q4,Q4,Y anhelando el hogar celestial,10,8,0.008056640625,False,0.016357421875,False
+MT-C,MT0005253065,Q3,Q4,"Cariño, toma mi mano, entiende",9,8,0.07832145690917969,True,0.05106925964355469,True
+MT-C,MT0005262725,Q3,Q4,Y abajo por Glenn de Brennan,8,10,0.0477294921875,False,0.12872314453125,False
+MT-C,MT0005285696,Q4,Q4,¡Te mantendré a salvo!,8,6,0.00537109375,False,0.01025390625,False
+MT-C,MT0005294278,Q3,Q4,Lamentar en lugar de olvidar,8,6,0.0634765625,False,0.2451171875,False
+MT-C,MT0005404111,Q1,Q1,Debajo de un sombrero de tarta de cerdo,14,13,0.0001220703125,False,0.0106201171875,False
+MT-C,MT0005409948,Q2,Q2,"Saque todo su cerebro, donde sus putas cuelgan",13,14,0.0037841796875,False,0.0086669921875,False
+MT-C,MT0005469880,Q1,Q4,"En una súplica llorosa, me miró a la cara",15,16,0.06451416015625,False,0.03814697265625,False
+MT-C,MT0005556630,Q4,Q4,"Cuando te despiertas, el sol brilla como nunca antes,",14,15,0.040771484375,False,0.018310546875,False
+MT-C,MT0005625762,Q1,Q1,"Hummer Rojo, Hummer Azul ambos en cromo",12,14,0.00457763671875,False,0.0029296875,False
+MT-C,MT0005638160,Q2,Q2,Reza por la sangre,6,5,0.0128173828125,False,0.00152587890625,False
+MT-C,MT0005695311,Q4,Q4,Voy a llorar mis lágrimas en la lluvia,12,13,0.0635986328125,False,0.0745849609375,False
+MT-C,MT0005751512,Q2,Q2,El olor de la sangre persigue esta habitación,9,9,0.0063629150390625,False,0.08728790283203125,False
+MT-C,MT0005826176,Q2,Q4,¡Vudú!,6,6,0.050048828125,False,0.01312255859375,False
+MT-C,MT0005828366,Q4,Q4,Llora sólo santo,5,6,0.00604248046875,False,0.00286865234375,False
+MT-C,MT0005884980,Q4,Q4,"O noche, divina, o noche",8,7,0.020751953125,False,0.011474609375,False
+MT-C,MT0006007936,Q2,Q2,Lo que se llama congelado elegido,3,5,0.00830078125,False,0.0179443359375,False
+MT-C,MT0006037085,Q4,Q4,"Oh, oh, bonito papel, lindas cintas de azul",13,11,0.08154296875,False,0.0517578125,False
+MT-C,MT0006051812,Q3,Q1,"Sí, sí, sí, sí",8,10,0.0675048828125,False,0.083251953125,False
+MT-C,MT0006078896,Q2,Q2,"Tortura neuro, colapso mental, un crimen atroz",13,14,0.0211181640625,False,0.0157470703125,False
+MT-C,MT0006129774,Q4,Q4,¿Será mi suerte ganarte?,9,11,0.0289306640625,False,0.022216796875,False
+MT-C,MT0006137300,Q4,Q4,"Señor, cuando llegue a casa, mi Salvador me uniré",13,13,0.048095703125,False,0.006103515625,False
+MT-C,MT0006164654,Q4,Q3,"Es un largo, largo camino hasta Reno, Nevada",11,13,0.0399169921875,False,0.008056640625,False
+MT-C,MT0006171393,Q3,Q3,Y luego te atrapas de la caída,9,11,0.036865234375,False,0.0726318359375,False
+MT-C,MT0006256204,Q2,Q2,Queimando las tiendas de la fila .,10,10,0.01239013671875,False,0.0076904296875,False
+MT-C,MT0006367176,Q1,Q1,"Cariño, encontrarás",5,7,0.01055908203125,False,0.0316619873046875,False
+MT-C,MT0006391732,Q2,Q2,Rey del estereo,6,6,0.0042724609375,False,0.0089111328125,False
+MT-C,MT0006400514,Q3,Q3,Con su cordero torturado,7,8,0.0397796630859375,False,0.082000732421875,True
+MT-C,MT0006410285,Q3,Q4,"Salgo, salgo del infierno",9,10,0.02947998046875,False,0.0537109375,False
+MT-C,MT0006431807,Q1,Q2,"Dijo que alguien ha sido baleado, alguien ha sido abusado",15,16,0.044189453125,False,0.0235595703125,False
+MT-C,MT0006514225,Q1,Q4,Cielo de anhelo y vacío (un sueño de vida),15,13,0.0400390625,False,0.0343017578125,False
+MT-C,MT0006552038,Q2,Q2,"Llena de quemados, apuñalados",10,8,0.005340576171875,False,0.0069580078125,False
+MT-C,MT0006587635,Q2,Q2,Trazas del pasado,5,6,0.00347900390625,False,0.0204925537109375,False
+MT-C,MT0006640142,Q2,Q1,Mis chicas son sexy y calientes.,9,11,0.092041015625,False,0.082763671875,False
+MT-C,MT0006695707,Q2,Q2,Y nos hace beber el vino envenenado para fornicar con nuestros reyes,5,7,0.00396728515625,False,0.00494384765625,False
+MT-C,MT0006773580,Q2,Q2,Donde el odio gobierna supremo,8,10,0.0076904296875,False,0.0074462890625,False
+MT-C,MT0006843007,Q1,Q4,Y cuando estoy contigo no hay bien ni mal,10,10,0.008497238159179688,False,0.008146286010742188,False
+MT-C,MT0006993597,Q1,Q1,"Prueba un poco de ternura, sí, vigila su surco",18,19,0.0198974609375,False,0.09210205078125,False
+MT-C,MT0007013069,Q1,Q1,"Aplausos, aplausos, aplausos, aplausos, aplausos, aplausos, aplaus",20,21,0.0240478515625,False,0.142333984375,False
+MT-C,MT0007067293,Q1,Q1,Las cortinas están dibujadas y las luces están apagadas,14,12,0.040802001953125,False,0.00439453125,False
+MT-C,MT0007075838,Q2,Q2,"La Nina, la pinta, la Santa María",10,10,0.001953125,False,0.017333984375,False
+MT-C,MT0007087238,Q4,Q4,El fuego es cálido y los espíritus brillantes,13,11,0.012939453125,False,0.00927734375,False
+MT-C,MT0007109938,Q2,Q2,"Me voy a sentar en la cima del mundo, y mierda en Brandy y Mase",20,20,0.02490234375,False,0.01611328125,False
+MT-C,MT0007199330,Q4,Q4,"¡Queremos ver tu gloria, Dios!",12,14,0.01385498046875,False,0.0023193359375,False
+MT-C,MT0007379700,Q2,Q3,Desesperados en busca de la condena,9,9,0.0532989501953125,False,0.050750732421875,False
+MT-C,MT0007401605,Q2,Q2,Mi redención está en tu muerte.,9,10,0.0068359375,False,0.01171875,False
+MT-C,MT0007413949,Q2,Q2,"Crisis, cerca de la muerte",8,9,0.00335693359375,False,0.00262451171875,False
+MT-C,MT0007421674,Q2,Q3,Que fueron mentidos por sus hombres,8,6,0.0694580078125,False,0.0118408203125,False
+MT-C,MT0007433643,Q4,Q3,Perdida de tiempo,5,7,0.02001953125,False,0.0711669921875,False
+MT-C,MT0007438571,Q3,Q3,Te lo habrías devuelto .,9,10,0.0164794921875,False,0.0029296875,False
+MT-C,MT0007477802,Q3,Q3,Sí lloró cubierto a cubierto,9,10,0.06201171875,False,0.0556640625,False
+MT-C,MT0007644103,Q1,Q1,"No, no puedo parar, no, no, no, no, no",16,14,0.096771240234375,True,0.1403961181640625,True
+MT-C,MT0007766156,Q4,Q1,Nunca supe de qué se trata el amor,10,11,0.01384735107421875,False,0.044769287109375,False
+MT-C,MT0007780572,Q2,Q2,El odio,2,3,0.0032958984375,False,0.0032958984375,False
+MT-C,MT0007785837,Q4,Q1,"Sabes que tu amor, bebé",8,6,0.0289306640625,False,0.0242919921875,False
+MT-C,MT0007818252,Q2,Q3,"Vuelve de nuevo, este dolor",9,9,0.020660400390625,False,0.01458740234375,False
+MT-C,MT0007859380,Q1,Q1,"Bebé puedes conducir mi coche y bebé te amo""",12,13,0.027099609375,False,0.0281982421875,False
+MT-C,MT0007868583,Q1,Q2,Mmm-hombre,6,5,0.088623046875,False,0.17669677734375,False
+MT-C,MT0007991638,Q2,Q2,Caminar con el muerto golpeado hombre roto,11,9,0.019287109375,False,0.00860595703125,False
+MT-C,MT0008029439,Q1,Q1,Los fumadores de cadenas y los boozers,11,11,0.08154296875,False,0.025634765625,False
+MT-C,MT0008084656,Q2,Q2,El payaso que llaman Pennywise,9,9,0.010009765625,False,0.00518798828125,False
+MT-C,MT0008113039,Q1,Q1,"No inventaría esto, no podría soñar tan bien",11,13,0.01025390625,False,0.0169677734375,False
+MT-C,MT0008121446,Q3,Q4,Corriendo lejos de aquí,6,7,0.029052734375,False,0.019683837890625,False
+MT-C,MT0008131425,Q1,Q4,"Danke Schoen, cariño, danke Schoen,",13,12,0.0224609375,False,0.013671875,False
+MT-C,MT0008211502,Q1,Q3,Mi amor es fuerte como un mar furioso,10,9,0.0788726806640625,False,0.1749420166015625,False
+MT-C,MT0008236217,Q1,Q4,"Me siento bien, me siento bien",8,7,0.19036865234375,False,0.13958740234375,False
+MT-C,MT0008276763,Q1,Q1,"Natación nocturna, paseo por la playa",9,11,0.0730743408203125,True,0.0469207763671875,False
+MT-C,MT0008352590,Q2,Q2,"Y Hittman lo golpeó; maldita sea, putas",14,12,0.009607315063476562,False,0.12865447998046875,False
+MT-C,MT0008401073,Q1,Q1,Toma esa barbacoa y el chile .,12,12,0.00341796875,False,0.0133056640625,False
+MT-C,MT0008493270,Q3,Q4,¡Oh juez !,6,5,0.02166748046875,False,0.0174407958984375,False
+MT-C,MT0008530072,Q2,Q2,"Una rosa negra sequeada y desgarrada está sola nunca conocida, siempre sabiendo.",19,20,0.010009765625,False,0.03271484375,False
+MT-C,MT0008530652,Q4,Q3,Flotando en el lago,7,7,0.049560546875,False,0.055419921875,False
+MT-C,MT0008570712,Q2,Q1,"Estoy disparando fuera de mi reinado, con un objetivo tipo Peyton Manning",18,17,0.003662109375,False,0.0057373046875,False
+MT-C,MT0008596505,Q4,Q4,Mamá besando a Papá Noel anoche,11,11,0.022705078125,False,0.007568359375,False
+MT-C,MT0008632122,Q1,Q3,Baila a una samba samba samba,8,7,0.08343505859375,False,0.05804443359375,False
+MT-C,MT0008734289,Q2,Q3,El río Carmine va,6,7,0.012451171875,False,0.001708984375,False
+MT-C,MT0008794071,Q4,Q4,"Oh, Nowell",4,6,0.009765625,False,0.023681640625,False
+MT-C,MT0008813307,Q3,Q3,Y luego se salvó misteriosamente.,9,9,0.009765625,False,0.044677734375,False
+MT-C,MT0008819987,Q4,Q4,para conocer a mi Salvador,6,6,0.06645256280899048,True,0.03515625,False
+MT-C,MT0008891523,Q1,Q4,Es tan alto como una montaña,7,5,0.00421905517578125,False,0.02393341064453125,False
+MT-C,MT0008969183,Q3,Q3,Me gusta hablar en mi sueño,7,7,0.02734375,False,0.022216796875,False
+MT-C,MT0009117202,Q2,Q1,"Tri-boro, negro volante, rap para Glaciers",13,14,0.010833740234375,False,0.003997802734375,False
+MT-C,MT0009164605,Q1,Q1,Saliendo contigo,5,7,0.025146484375,False,0.02978515625,False
+MT-C,MT0009213083,Q1,Q1,Tan caliente que vamos a necesitar un poco de lluvia aquí,12,11,0.02099609375,False,0.011474609375,False
+MT-C,MT0009263768,Q3,Q4,Página dos,5,6,0.0137939453125,False,0.02392578125,False
+MT-C,MT0009300582,Q3,Q3,"Lo has descubierto, ¿verdad?",10,9,0.035888671875,False,0.0291748046875,False
+MT-C,MT0009311775,Q2,Q3,Demasiado tarde también Dime que se acabó ahora,13,12,0.03302001953125,False,0.0146484375,False
+MT-C,MT0009346128,Q2,Q2,Esa gorra azul de Topshop que llevas es agradable.,15,15,0.058879852294921875,True,0.01776123046875,False
+MT-C,MT0009360971,Q2,Q2,"Bang, sucedió.",6,8,0.00537109375,False,0.01239013671875,False
+MT-C,MT0009368615,Q3,Q3,¿No recuerdas el día?,8,7,0.048095703125,False,0.030029296875,False
+MT-C,MT0009378909,Q1,Q4,"Ooh, me han chupado (supido)",13,11,0.022491455078125,False,0.020721435546875,False
+MT-C,MT0009521580,Q3,Q3,Quita estos sentimientos porque me están derribando,11,9,0.0111083984375,False,0.02783203125,False
+MT-C,MT0009619048,Q3,Q4,Frío como hielo,7,6,0.079498291015625,False,0.0518798828125,False
+MT-C,MT0009781899,Q3,Q3,No lo sabía.,5,6,0.002197265625,False,0.006103515625,False
+MT-C,MT0009872131,Q2,Q4,Camptown Race tiene cinco millas de largo,10,8,0.0487060546875,False,0.01226806640625,False
+MT-C,MT0010290785,Q4,Q4,¡Ha nacido el Rey de Israel!,9,11,0.01611328125,False,0.005126953125,False
+MT-C,MT0010290788,Q4,Q4,¡Nuestro Señor Emmanuel!,7,9,0.0126953125,False,0.027099609375,False
+MT-C,MT0010305995,Q4,Q4,¡Venid!,6,8,0.004150390625,False,0.0067138671875,False
+MT-C,MT0010310894,Q2,Q2,"Viene de las estrellas, Señor de todos",10,11,0.0081787109375,False,0.0126953125,False
+MT-C,MT0010310897,Q2,Q2,El asesinato es mi derecho de nacimiento el linaje demuestra la aristocracia,16,14,0.00567626953125,False,0.0111083984375,False
+MT-C,MT0010310899,Q2,Q2,"Inocentes inocentes, mentiras de los decadentes",12,14,0.010986328125,False,0.0169677734375,False
+MT-C,MT0010369823,Q2,Q2,Indoctrinado,5,5,0.0057373046875,False,0.0015869140625,False
+MT-C,MT0010392442,Q1,Q4,¿Es de extrañar que mi corazón esté lleno de alegría?,14,15,0.056884765625,False,0.01318359375,False
+MT-C,MT0010405928,Q2,Q2,"Violencia que inflige dolor, los funerarios salvajes niegan",16,16,0.02471923828125,False,0.0286865234375,False
+MT-C,MT0010548963,Q1,Q4,"Cariño , lo sé .",7,7,0.017543792724609375,True,0.035076141357421875,False
+MT-C,MT0010616215,Q2,Q2,"Joder Lawrence Powell y Presino, Wynd y Koon.",15,14,0.0206298828125,False,0.0208740234375,False
+MT-C,MT0010624346,Q2,Q2,"Estrecho G's, dinero y propiedades",11,10,0.0029296875,False,0.0020751953125,False
+MT-C,MT0010687397,Q2,Q2,Cierto de su destino,6,6,0.00811767578125,False,0.01898193359375,False
+MT-C,MT0010701929,Q3,Q3,"Dame toda mi misericordia, dé todo mi corazón.",12,12,0.045654296875,False,0.02734375,False
+MT-C,MT0010706869,Q1,Q1,"Oh, quiero hacerlo",5,6,0.02099609375,False,0.0030517578125,False
+MT-C,MT0010751134,Q3,Q3,Escondo las lágrimas que esperan hasta,9,8,0.018310546875,False,0.016845703125,False
+MT-C,MT0010753520,Q3,Q3,Sus últimos adiós.,6,7,0.017822265625,False,0.0068359375,False
+MT-C,MT0010754290,Q1,Q1,"¡Oh, amante! ¡Sí!",12,13,0.0396728515625,False,0.0389404296875,False
+MT-C,MT0010978213,Q2,Q2,"El líder de la banda lo disparó, el rapero Derek Jeter.",17,19,0.0052490234375,False,0.019775390625,False
+MT-C,MT0011069243,Q3,Q3,Siempre tenemos que decir adiós.,9,10,0.061279296875,False,0.00146484375,False
+MT-C,MT0011145388,Q2,Q2,"Porque nos llaman cojos, perras, y heffers, y las putas",19,21,0.00537109375,False,0.010009765625,False
+MT-C,MT0011353873,Q2,Q3,"Juró a lo mejor, oh juró a vengarse, oh",16,18,0.01409912109375,False,0.01214599609375,False
+MT-C,MT0011376343,Q4,Q2,"Temer a un Rasta de primer nivel, original",12,12,0.0015869140625,False,0.029052734375,False
+MT-C,MT0011387901,Q2,Q3,Su ventana del dormitorio,6,8,0.0164794921875,False,0.04022216796875,False
+MT-C,MT0011403548,Q4,Q3,Era como un fósforo encendido,8,8,0.0093994140625,False,0.0128173828125,False
+MT-C,MT0011821215,Q1,Q1,Seguro que lo haces como un momento soleado,12,12,0.027618408203125,False,0.019561767578125,False
+MT-C,MT0011909571,Q1,Q4,"Cuando llegue a casa, sí.",7,8,0.0380859375,False,0.00732421875,False
+MT-C,MT0011924316,Q2,Q2,"El día del juicio, Alá llama,",10,9,0.0318603515625,False,0.008056640625,False
+MT-C,MT0011928183,Q1,Q4,Me quedé ahí como si estuviera hipnotizado.,14,13,0.0281982421875,False,0.197998046875,False
+MT-C,MT0011975274,Q2,Q2,Mis chicas fueron a su habitación para hacer la obra.,5,4,0.00927734375,False,0.0081787109375,False
+MT-C,MT0012000832,Q4,Q4,Canta abajo a un babilónico,8,7,0.011474609375,False,0.00830078125,False
+MT-C,MT0012028572,Q2,Q2,Cuatro negros jheri curl pateando el polvo,11,10,0.00372314453125,False,0.001708984375,False
+MT-C,MT0012030545,Q2,Q2,Cubo de hielo la perra asesina peeler de sombrero,17,15,0.0045166015625,False,0.0028076171875,False
+MT-C,MT0012031327,Q2,Q2,Porque Al Davis nunca nos pagó,8,8,0.0052490234375,False,0.0069580078125,False
+MT-C,MT0012033786,Q2,Q2,"Y el pene de Eazy, huele como la mierda de MC Ren.",18,18,0.0086669921875,False,0.0042724609375,False
+MT-C,MT0012034242,Q4,Q4,Que cada alma huérfana sabrá,10,10,0.0048828125,False,0.01220703125,False
+MT-C,MT0012159808,Q4,Q4,Como mis pensamientos vuelven a parpadear a mi vieja llama,17,16,0.0379638671875,False,0.0667724609375,False
+MT-C,MT0012333553,Q4,Q3,Elegancia y decadencia,6,4,0.00537109375,False,0.01324462890625,False
+MT-C,MT0012334245,Q1,Q3,"Deslizarse, en cualquier disfraz",10,8,0.032135009765625,False,0.014862060546875,False
+MT-C,MT0012639323,Q1,Q1,"y su propio sudor huele mejor,",10,9,0.01043701171875,False,0.017822265625,False
+MT-C,MT0012644193,Q4,Q4,Y en algún lugar profundo dentro escucho susurros de anhelos,16,15,0.0147705078125,False,0.0272216796875,False
+MT-C,MT0012738934,Q2,Q2,Y hasta me he jodido el crack de una estudiante.,13,14,0.00970458984375,False,0.01556396484375,False
+MT-C,MT0012863101,Q1,Q3,No olvides tu segundo viento,7,7,0.0264892578125,False,0.005615234375,False
+MT-C,MT0012865192,Q2,Q2,"Bebé de Boston, bebé de Boston, caminando por la calle",15,13,0.10527801513671875,True,0.10590362548828125,True
+MT-C,MT0013070871,Q3,Q3,Expresé un suspiro y luego susurré adiós adiós a mi felicidad,19,20,0.031005859375,False,0.03125,False
+MT-C,MT0013161246,Q3,Q4,Tener que alejarse,7,9,0.0179595947265625,False,0.05584716796875,True
+MT-C,MT0013186132,Q1,Q1,"Quiero treinta mil de responsabilidad""",8,8,0.018768310546875,False,0.0233154296875,False
+MT-C,MT0013219857,Q3,Q3,"Señor, Señor, Señor, Señor, Señor, Señor, Señor",14,13,0.082275390625,False,0.0872802734375,False
+MT-C,MT0013280170,Q4,Q4,Con mi arado y cuchillo,9,8,0.006256103515625,False,0.009796142578125,False
+MT-C,MT0013613711,Q2,Q2,Reino de la muerte . ¿Cuál es el último comando ?,14,14,0.00244140625,False,0.0107421875,False
+MT-C,MT0013637631,Q1,Q4,"Ba-dee-ya (Dee-ya, dee-ya), digamos, ¿recuerdas?",12,11,0.0,False,0.019927978515625,True
+MT-C,MT0013795989,Q1,Q1,Ad Rock también conocido como cheddar afilado,12,10,0.1651611328125,False,0.09765625,False
+MT-C,MT0013800071,Q1,Q1,"Me encanta amarte, bebé (me encanta amarte, bebé)",15,14,0.000244140625,False,0.011474609375,False
+MT-C,MT0013868618,Q3,Q3,Pensé que todo estaba bien hasta tu llamada .,11,12,0.01416015625,False,0.017333984375,False
+MT-C,MT0013924254,Q1,Q4,Casa en el campo,4,5,0.0108642578125,False,0.0108642578125,False
+MT-C,MT0013955066,Q4,Q4,Feria de Scarborough,5,6,0.0126953125,False,0.0126953125,False
+MT-C,MT0014118699,Q3,Q3,Así que si te rompí el corazón anoche,12,12,0.046142578125,False,0.061279296875,False
+MT-C,MT0014135173,Q2,Q2,El sabor del vanadio,6,6,0.0137939453125,False,0.00311279296875,False
+MT-C,MT0014584473,Q3,Q4,"Tren, tren, viene abajo, abajo de la línea",12,12,0.07038116455078125,True,0.07038116455078125,True
+MT-C,MT0014615863,Q2,Q2,"Bun be es el nombre, UGK es el clic",12,13,0.013427734375,False,0.001953125,False
+MT-C,MT0014665667,Q3,Q4,"Estarás bien, con tu Navidad de blanco",10,11,0.02978515625,False,0.15283203125,False
+MT-C,MT0014693814,Q3,Q3,Reírse antes del dolor,7,6,0.117401123046875,False,0.031494140625,False
+MT-C,MT0014974957,Q2,Q2,De un presidente descarrilado,7,5,0.0035400390625,False,0.0030517578125,False
+MT-C,MT0014980594,Q2,Q2,Por el derramamiento diario de sangre,9,7,0.0030517578125,False,0.001220703125,False
+MT-C,MT0015506396,Q4,Q4,"De santa ira,",5,7,0.0411376953125,False,0.0042724609375,False
+MT-C,MT0015511866,Q1,Q1,Señor de la danza,5,6,0.013641357421875,False,0.0068359375,False
+MT-C,MT0015599764,Q3,Q3,Ria María,4,6,0.03035259246826172,False,0.014073371887207031,True
+MT-C,MT0015665796,Q3,Q3,¿Cuándo comienzan a morir las hojas?,11,11,0.030517578125,False,0.02392578125,False
+MT-C,MT0015694671,Q3,Q3,¿Estás seguro de que vale la pena?,10,9,0.015869140625,False,0.080322265625,False
+MT-C,MT0015962332,Q2,Q2,Un engañoso hijo de puta siempre corre a su hermano cuando está encendido.,18,16,0.13623046875,False,0.02294921875,False
+MT-C,MT0016897938,Q4,Q4,Divino,3,5,0.006591796875,False,0.01318359375,False
+MT-C,MT0016932218,Q4,Q4,A una mina de platino,7,7,0.0255126953125,False,0.01025390625,False
+MT-C,MT0016971741,Q1,Q1,Nunca he conocido a un hombre como él.,10,10,0.001953125,False,0.015625,False
+MT-C,MT0018029465,Q1,Q3,"La próxima vez que salguemos, me redimiré.",14,14,0.0196533203125,False,0.013671875,False
+MT-C,MT0018651126,Q1,Q4,"He visto a un creyente, he visto a Moisés vestido de rojo",15,16,0.1673583984375,False,0.0093994140625,False
+MT-C,MT0026135542,Q1,Q4,Te tengo en lo profundo de mi corazón.,10,9,0.06390380859375,False,0.00958251953125,False
+MT-C,MT0026520343,Q2,Q3,"Demasiado feo (demasiado feo, demasiado feo)",17,15,0.011444091796875,False,0.010345458984375,False
+MT-C,MT0026727455,Q1,Q1,"Ooh, ooh, ooh, ooh, ooh, ooh,",19,17,0.00732421875,False,0.006591796875,False
+MT-C,MT0026753827,Q1,Q4,Yo creo en el amor,6,6,0.0113525390625,False,0.0191650390625,False
+MT-C,MT0026776967,Q4,Q4,Jesús y yo tenemos nuestro propio asunto.,9,10,0.019775390625,False,0.027587890625,False
+MT-C,MT0026805049,Q1,Q4,Mucho amor bueno toda la noche,8,6,0.0819091796875,False,0.14208984375,False
+MT-C,MT0026898936,Q2,Q2,"Janie es una nazi, nazi.",9,11,0.01605224609375,False,0.017822265625,False
+MT-C,MT0026985012,Q2,Q2,El más buscado de AmeriKKKa,10,12,0.0028076171875,False,0.00537109375,False
+MT-C,MT0026987140,Q2,Q2,En mi civic o en este negocio del espectáculo,11,13,0.0020751953125,False,0.0172119140625,False
+MT-C,MT0027072382,Q1,Q1,Las sábanas de satín son muy románticas.,13,13,0.0245361328125,False,0.0596923828125,False
+MT-C,MT0027075208,Q2,Q2,"""Mi nominado Baphomet"", venga a bailar conmigo",15,16,0.0479736328125,False,0.030120849609375,False
+MT-C,MT0027149420,Q1,Q1,"Sólo toca mi, toca mi, toca mi, toca mi, toca mi canción favorita",19,21,0.016357421875,False,0.0078125,False
+MT-C,MT0027182657,Q3,Q3,Así que te gané hasta el golpe,10,9,0.03515625,False,0.05322265625,False
+MT-C,MT0027317557,Q2,Q2,"El dinero, el dinero",6,6,0.009033203125,False,0.00555419921875,False
+MT-C,MT0027976714,Q4,Q4,Bajo mi escudo,5,5,0.041259765625,False,0.02783203125,False
+MT-C,MT0028293340,Q4,Q3,Caminé por una calle solitaria,8,7,0.109283447265625,True,0.005889892578125,False
+MT-C,MT0028335228,Q4,Q1,Tengo miedo.,5,7,0.0121002197265625,False,0.0157470703125,True
+MT-C,MT0028617797,Q2,Q2,Sangrado,4,4,0.004638671875,False,0.00537109375,False
+MT-C,MT0028694655,Q4,Q4,"Cereza, cereza, no te olvides",11,13,0.0213623046875,False,0.0411376953125,False
+MT-C,MT0028698324,Q3,Q3,"Bueno, tal vez te mataría",9,11,0.11878204345703125,True,0.0174560546875,False
+MT-C,MT0028772639,Q2,Q2,Bajo abajo abajo abajo abajo,6,5,0.0081787109375,False,0.01678466796875,False
+MT-C,MT0029065626,Q1,Q4,Lavarse en un cubo de barro,9,10,0.03472900390625,False,0.007568359375,False
+MT-C,MT0030007733,Q4,Q4,"Y la Palabra estaba con Jah (Señor de los Señores, aleluya, aleluya)",24,22,0.0186767578125,False,0.013671875,False
+MT-C,MT0030160582,Q2,Q2,"¡Oh Allah, Bismillahi Rahman Nir Raheem!",17,17,0.0252532958984375,False,0.037784576416015625,False
+MT-C,MT0030327630,Q2,Q3,Desarrollo al atardecer,8,6,0.01765918731689453,False,0.013499259948730469,True
+MT-C,MT0030369896,Q4,Q4,"La forma en que canta, y sus anillos de colores brillantes",15,14,0.05712890625,False,0.0780029296875,False
+MT-C,MT0030484925,Q1,Q1,Me hace sentir tan bien,6,5,0.0526123046875,False,0.004638671875,False
+MT-C,MT0030504803,Q3,Q4,Reina de Luxemburgo,6,8,0.01806640625,False,0.054931640625,False
+MT-C,MT0031618741,Q4,Q3,Y entra su príncipe encantador,7,8,0.0963134765625,False,0.0172119140625,False
+MT-C,MT0031626819,Q4,Q3,Quiero que me digas por qué me dejaste.,13,12,0.052490234375,False,0.1064453125,False
+MT-C,MT0031693432,Q3,Q3,Recibí una carta de que mi hombre estaba muriendo.,13,13,0.019775390625,False,0.0111083984375,False
+MT-C,MT0031826774,Q4,Q4,De Dios nuestro Padre Celestial,8,6,0.03271484375,False,0.021728515625,False
+MT-C,MT0032048707,Q4,Q4,"La gente tan ocupada, me hace sentir mareado, la luz del taxi brilla tan brillante",20,21,0.030517578125,False,0.0479736328125,False
+MT-C,MT0032060949,Q4,Q3,Tengo muchos amigos locos.,8,7,0.0218505859375,False,0.0152587890625,False
+MT-C,MT0032157716,Q2,Q2,Un hijo de puta estúpido dijo que le debía,12,14,0.003662109375,False,0.0150146484375,False
+MT-C,MT0033226848,Q3,Q3,Prueba que está más cerca,8,6,0.032958984375,False,0.0211181640625,False
+MT-C,MT0033391277,Q4,Q3,"Augusto, debe morir,",6,7,0.4061279296875,True,0.02294921875,False
+MT-C,MT0033733581,Q4,Q4,Canta abajo a un babilónico,8,9,0.0115966796875,False,0.0030517578125,False
+MT-C,MT0033958450,Q1,Q4,Es el pequeño San Nic... el pequeño San Nic...,12,12,0.00799560546875,False,0.02099609375,False
+MT-C,MT0034574251,Q3,Q2,"Ah Dios ama a un borracho, para siempre y siempre, amen",15,15,0.038482666015625,False,0.03814697265625,False
+MT-C,MT0034670435,Q2,Q2,Escucha la voz del profeta,7,8,0.0179443359375,False,0.00640869140625,False
+MT-C,MT0034694413,Q2,Q2,"Tú pagas tus cuotas , pero a quién pagas ?",13,12,0.021270751953125,False,0.006805419921875,False
+MT-C,MT0034992204,Q4,Q4,Sabes que me hace sonreír,9,8,0.047607421875,False,0.005859375,False
+MT-C,MT0034996484,Q2,Q3,¡Vete de mi camino!,10,8,0.0064697265625,False,0.02227783203125,False
+MT-C,MT0035332835,Q2,Q2,En el sufrimiento,4,6,0.00299072265625,False,0.00164794921875,False
